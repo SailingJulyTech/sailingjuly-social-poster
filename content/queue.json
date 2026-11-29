@@ -7255,5 +7255,25 @@
     "posted_at": {},
     "facebook_story": true,
     "instagram_story": true
+  },
+  {
+    "id": "episode-15-55-learning-to-see-the-weld-puddle",
+    "scheduled_for": "2026-11-29T23:00:00Z",
+    "platforms": [
+      "facebook",
+      "instagram",
+      "tiktok"
+    ],
+    "caption": "I could not see the puddle until someone showed me where to touch. Then I tried the weld again. Rebuilding a Pearson 34 named July. Full episode on SailingJuly.",
+    "captions": {
+      "instagram": "I could not see the puddle until someone showed me where to touch. Then I tried the weld again. Rebuilding a Pearson 34 named July on a budget. #sailboat #boatrebuild #sailingjuly",
+      "tiktok": "I could not see the puddle until someone showed me where to touch. Then I tried the weld again. #sailboat #boatrebuild #sailingjuly"
+    },
+    "media_url": "https://github.com/SailingJulyTech/sailingjuly-social-poster/releases/download/8fd4b34a-8bf0-42c5-9fce-22be9a00b17d/85fb9338-ca94-4402-86a5-0ad8902c8df9.mp4",
+    "media_type": "video",
+    "status": "pending",
+    "posted_at": {},
+    "facebook_story": true,
+    "instagram_story": true
   }
 ]
