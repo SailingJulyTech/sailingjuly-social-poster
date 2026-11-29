@@ -7178,10 +7178,17 @@
     },
     "media_url": "https://github.com/SailingJulyTech/sailingjuly-social-poster/releases/download/7ff3dcdc-68e3-4264-897c-f12602d170c2/4afbdaeb-f163-4f51-b6c3-c34ef18563fd.mp4",
     "media_type": "video",
-    "status": "pending",
-    "posted_at": {},
+    "status": "posted",
+    "posted_at": {
+      "facebook": "2026-11-28T23:59:32.861977+00:00",
+      "instagram": "2026-11-29T00:00:45.525254+00:00"
+    },
     "facebook_story": true,
-    "instagram_story": true
+    "instagram_story": true,
+    "last_result": {
+      "facebook": true,
+      "instagram": true
+    }
   },
   {
     "id": "episode-16-23-the-arch-base-is-a-tight",
@@ -7198,9 +7205,15 @@
     },
     "media_url": "https://github.com/SailingJulyTech/sailingjuly-social-poster/releases/download/36698757-6455-4ee5-8cc1-ed9bfb3d3616/4bb9f3c6-03ab-4feb-9257-e571cd670564.mp4",
     "media_type": "video",
-    "status": "pending",
-    "posted_at": {},
+    "status": "failed",
+    "posted_at": {
+      "instagram": "2026-11-29T00:02:45.343775+00:00"
+    },
     "facebook_story": true,
-    "instagram_story": true
+    "instagram_story": true,
+    "last_result": {
+      "facebook": false,
+      "instagram": true
+    }
   }
 ]
