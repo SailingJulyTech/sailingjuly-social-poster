@@ -7231,10 +7231,17 @@
     },
     "media_url": "https://github.com/SailingJulyTech/sailingjuly-social-poster/releases/download/c7642887-5145-43bc-80b5-b48fa974d1cb/e7a7f8b6-ad19-414a-b05d-5b0369dded1c.mp4",
     "media_type": "video",
-    "status": "pending",
-    "posted_at": {},
+    "status": "posted",
+    "posted_at": {
+      "facebook": "2026-11-29T22:53:30.747291+00:00",
+      "instagram": "2026-11-29T22:54:39.590886+00:00"
+    },
     "facebook_story": true,
-    "instagram_story": true
+    "instagram_story": true,
+    "last_result": {
+      "facebook": true,
+      "instagram": true
+    }
   },
   {
     "id": "episode-12-29-somebody-unplugged-the-battery-charger",
@@ -7251,10 +7258,17 @@
     },
     "media_url": "https://github.com/SailingJulyTech/sailingjuly-social-poster/releases/download/5ff9b571-39ee-4902-93c1-b2af0d9dc15b/1dcf484a-818e-4720-83c2-324c328a25da.mp4",
     "media_type": "video",
-    "status": "pending",
-    "posted_at": {},
+    "status": "posted",
+    "posted_at": {
+      "facebook": "2026-11-29T22:55:25.066105+00:00",
+      "instagram": "2026-11-29T22:56:35.294515+00:00"
+    },
     "facebook_story": true,
-    "instagram_story": true
+    "instagram_story": true,
+    "last_result": {
+      "facebook": true,
+      "instagram": true
+    }
   },
   {
     "id": "episode-15-55-learning-to-see-the-weld-puddle",
