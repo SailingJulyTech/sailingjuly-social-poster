@@ -7215,5 +7215,25 @@
       "facebook": false,
       "instagram": true
     }
+  },
+  {
+    "id": "ep17-day3-the-arch-12-charlie-said-stop-i-said-hell",
+    "scheduled_for": "2026-11-29T22:00:00Z",
+    "platforms": [
+      "facebook",
+      "instagram",
+      "tiktok"
+    ],
+    "caption": "Charlie told me to stop and add another tack. I said hell no and tacked it anyway. Rebuilding a Pearson 34 named July. Full episode on SailingJuly.",
+    "captions": {
+      "instagram": "Charlie told me to stop and add another tack. I said hell no and tacked it anyway. Rebuilding a Pearson 34 named July on a budget. #sailboat #boatrebuild #sailingjuly",
+      "tiktok": "Charlie told me to stop and add another tack. I said hell no and tacked it anyway. #sailboat #boatrebuild #sailingjuly"
+    },
+    "media_url": "https://github.com/SailingJulyTech/sailingjuly-social-poster/releases/download/c7642887-5145-43bc-80b5-b48fa974d1cb/e7a7f8b6-ad19-414a-b05d-5b0369dded1c.mp4",
+    "media_type": "video",
+    "status": "pending",
+    "posted_at": {},
+    "facebook_story": true,
+    "instagram_story": true
   }
 ]
