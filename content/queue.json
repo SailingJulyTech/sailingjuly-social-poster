@@ -7235,5 +7235,25 @@
     "posted_at": {},
     "facebook_story": true,
     "instagram_story": true
+  },
+  {
+    "id": "episode-12-29-somebody-unplugged-the-battery-charger",
+    "scheduled_for": "2026-11-29T22:30:00Z",
+    "platforms": [
+      "facebook",
+      "instagram",
+      "tiktok"
+    ],
+    "caption": "The battery charger quit on its own because somebody unplugged it. Here is how we found it. Rebuilding a Pearson 34 named July. Full episode on SailingJuly.",
+    "captions": {
+      "instagram": "The battery charger quit on its own because somebody unplugged it. Here is how we found it. Rebuilding a Pearson 34 named July on a budget. #sailboat #boatrebuild #sailingjuly",
+      "tiktok": "The battery charger quit on its own because somebody unplugged it. Here is how we found it. #sailboat #boatrebuild #sailingjuly"
+    },
+    "media_url": "https://github.com/SailingJulyTech/sailingjuly-social-poster/releases/download/5ff9b571-39ee-4902-93c1-b2af0d9dc15b/1dcf484a-818e-4720-83c2-324c328a25da.mp4",
+    "media_type": "video",
+    "status": "pending",
+    "posted_at": {},
+    "facebook_story": true,
+    "instagram_story": true
   }
 ]
