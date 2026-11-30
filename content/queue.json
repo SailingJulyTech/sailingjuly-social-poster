@@ -7296,5 +7296,25 @@
       "facebook": true,
       "instagram": true
     }
+  },
+  {
+    "id": "ep17-day3-the-arch-13-metal-flows-to-where-it-s",
+    "scheduled_for": "2026-11-30T22:00:00Z",
+    "platforms": [
+      "facebook",
+      "instagram",
+      "tiktok"
+    ],
+    "caption": "Charlie's whole welding lesson comes down to heat: metal flows where it's hottest. Rebuilding a Pearson 34 named July. Full episode on SailingJuly.",
+    "captions": {
+      "instagram": "Charlie's whole welding lesson comes down to heat: metal flows where it's hottest. #welding #aluminum #sailboat #sailingjuly",
+      "tiktok": "Metal flows where it's hottest. Charlie's welding lesson #welding #aluminum #sailboat"
+    },
+    "media_url": "https://github.com/SailingJulyTech/sailingjuly-social-poster/releases/download/5d3492c0-f563-4dc2-891f-ea6ad57ea0d4/262fea1e-011e-4e13-a7e6-5108ad17836f.mp4",
+    "media_type": "video",
+    "status": "pending",
+    "posted_at": {},
+    "facebook_story": true,
+    "instagram_story": true
   }
 ]
