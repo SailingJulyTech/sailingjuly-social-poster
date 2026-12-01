@@ -7323,5 +7323,25 @@
       "facebook": true,
       "instagram": true
     }
+  },
+  {
+    "id": "ep17-day3-the-arch-14-one-wrong-number-ruined-my-gas",
+    "scheduled_for": "2026-12-01T22:00:00Z",
+    "platforms": [
+      "facebook",
+      "instagram",
+      "tiktok"
+    ],
+    "caption": "The website said 15. The flow meter didn't read that. One wrong number. Rebuilding a Pearson 34 named July to sail and dive on a budget. Full episode on SailingJuly.",
+    "captions": {
+      "instagram": "The website said 15. The flow meter didn't read that. One wrong number.\nRebuilding a Pearson 34 named July to sail and dive on a budget. Full episode on SailingJuly.\n#sailing #boatrebuild #welding",
+      "tiktok": "The website said 15. The flow meter didn't read that. One wrong number. #sailing #boatrebuild #welding"
+    },
+    "media_url": "https://github.com/SailingJulyTech/sailingjuly-social-poster/releases/download/43971a43-c04f-4b2e-9fb2-21db0e69ce7d/9a2bc4ac-c36f-4f1c-b275-07b084d6e343.mp4",
+    "media_type": "video",
+    "status": "pending",
+    "posted_at": {},
+    "facebook_story": true,
+    "instagram_story": true
   }
 ]
