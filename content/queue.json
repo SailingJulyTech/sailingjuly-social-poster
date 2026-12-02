@@ -7339,9 +7339,16 @@
     },
     "media_url": "https://github.com/SailingJulyTech/sailingjuly-social-poster/releases/download/43971a43-c04f-4b2e-9fb2-21db0e69ce7d/9a2bc4ac-c36f-4f1c-b275-07b084d6e343.mp4",
     "media_type": "video",
-    "status": "pending",
-    "posted_at": {},
+    "status": "posted",
+    "posted_at": {
+      "facebook": "2026-12-02T04:58:29.816765+00:00",
+      "instagram": "2026-12-02T04:59:49.611910+00:00"
+    },
     "facebook_story": true,
-    "instagram_story": true
+    "instagram_story": true,
+    "last_result": {
+      "facebook": true,
+      "instagram": true
+    }
   }
 ]
