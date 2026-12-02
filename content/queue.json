@@ -7390,5 +7390,25 @@
     "posted_at": {},
     "facebook_story": true,
     "instagram_story": true
+  },
+  {
+    "id": "i-still-cant-weld-11-going-to-college-to-learn-to",
+    "scheduled_for": "2026-12-02T23:00:00Z",
+    "platforms": [
+      "facebook",
+      "instagram",
+      "tiktok"
+    ],
+    "caption": "Going To College To Learn To Weld A real welding center, a pro watching, and a first try. Full episode on SailingJuly.",
+    "captions": {
+      "instagram": "Going To College To Learn To Weld A real welding center, a pro watching, and a first try. #sailboat #boatlife #welding",
+      "tiktok": "Going To College To Learn To Weld A real welding center, a pro watching, and a first try. #sailboat #boatlife #welding"
+    },
+    "media_url": "https://github.com/SailingJulyTech/sailingjuly-social-poster/releases/download/bd62e0c4-80ce-4f59-b8e3-0f341523fc31/9002eda3-5b74-48f1-83e1-f7f6baabd44b.mp4",
+    "media_type": "video",
+    "status": "pending",
+    "posted_at": {},
+    "facebook_story": true,
+    "instagram_story": true
   }
 ]
