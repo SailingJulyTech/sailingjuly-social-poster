@@ -7350,5 +7350,25 @@
       "facebook": true,
       "instagram": true
     }
+  },
+  {
+    "id": "episode-15-56-i-m-not-leaving-until-one",
+    "scheduled_for": "2026-12-02T22:30:00Z",
+    "platforms": [
+      "facebook",
+      "instagram",
+      "tiktok"
+    ],
+    "caption": "I'm Not Leaving Until One Weld Looks Decent One goal for the day: a weld Mello can point at. Full episode on SailingJuly.",
+    "captions": {
+      "instagram": "I'm Not Leaving Until One Weld Looks Decent One goal for the day: a weld Mello can point at. #sailboat #boatlife #welding",
+      "tiktok": "I'm Not Leaving Until One Weld Looks Decent One goal for the day: a weld Mello can point at. #sailboat #boatlife #welding"
+    },
+    "media_url": "https://github.com/SailingJulyTech/sailingjuly-social-poster/releases/download/ab55547f-f4d8-4423-aad3-97348152998c/c1384d27-583b-4ca0-bb67-4e7b3b2dd084.mp4",
+    "media_type": "video",
+    "status": "pending",
+    "posted_at": {},
+    "facebook_story": true,
+    "instagram_story": true
   }
 ]
