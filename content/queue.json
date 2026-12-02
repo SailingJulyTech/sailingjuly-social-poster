@@ -7370,5 +7370,25 @@
     "posted_at": {},
     "facebook_story": true,
     "instagram_story": true
+  },
+  {
+    "id": "ep18-the-bend-7-one-single-rail-all-the-way",
+    "scheduled_for": "2026-12-02T22:00:00Z",
+    "platforms": [
+      "facebook",
+      "instagram",
+      "tiktok"
+    ],
+    "caption": "One Single Rail All The Way Around An argument over the rail turns into the better design. Full episode on SailingJuly.",
+    "captions": {
+      "instagram": "One Single Rail All The Way Around An argument over the rail turns into the better design. #sailboat #boatlife #welding",
+      "tiktok": "One Single Rail All The Way Around An argument over the rail turns into the better design. #sailboat #boatlife #welding"
+    },
+    "media_url": "https://github.com/SailingJulyTech/sailingjuly-social-poster/releases/download/c116007f-24b8-4ca1-baee-ecd1448896a2/7d5ffedd-a507-487d-a731-07d1858dc3b7.mp4",
+    "media_type": "video",
+    "status": "pending",
+    "posted_at": {},
+    "facebook_story": true,
+    "instagram_story": true
   }
 ]
