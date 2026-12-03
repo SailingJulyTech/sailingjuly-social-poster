@@ -7431,5 +7431,25 @@
       "facebook": true,
       "instagram": true
     }
+  },
+  {
+    "id": "ep18-the-bend-8-tracing-the-arch-s-curve-before",
+    "scheduled_for": "2026-12-03T22:00:00Z",
+    "platforms": [
+      "facebook",
+      "instagram",
+      "tiktok"
+    ],
+    "caption": "Figuring out the curve for the arch's pipe before anyone cuts it. Full episode on SailingJuly.",
+    "captions": {
+      "instagram": "Tracing the arch's curve before cutting pipe. Follow the rebuild of July. #sailingjuly #boatrebuild #welding",
+      "tiktok": "Tracing the arch's curve before cutting the pipe. #sailingjuly #boatrebuild #welding"
+    },
+    "media_url": "https://github.com/SailingJulyTech/sailingjuly-social-poster/releases/download/cf3fa68a-c344-45e2-ad31-de6cf6420f30/20966c12-9347-4928-8656-3b3147cfcb26.mp4",
+    "media_type": "video",
+    "status": "pending",
+    "posted_at": {},
+    "facebook_story": true,
+    "instagram_story": true
   }
 ]
