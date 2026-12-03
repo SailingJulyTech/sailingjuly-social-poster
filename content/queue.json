@@ -7451,5 +7451,25 @@
     "posted_at": {},
     "facebook_story": true,
     "instagram_story": true
+  },
+  {
+    "id": "ep17-day3-the-arch-15-heat-is-a-magnet-for-liquid",
+    "scheduled_for": "2026-12-03T22:30:00Z",
+    "platforms": [
+      "facebook",
+      "instagram",
+      "tiktok"
+    ],
+    "caption": "Charlie's whole welding lesson comes down to heat: the metal flows where the torch points. Full episode on SailingJuly.",
+    "captions": {
+      "instagram": "Charlie's whole welding lesson comes down to heat. Follow the rebuild of July. #sailingjuly #welding #boatrebuild",
+      "tiktok": "Heat is a magnet for liquid metal. Charlie's welding lesson. #sailingjuly #welding #boatrebuild"
+    },
+    "media_url": "https://github.com/SailingJulyTech/sailingjuly-social-poster/releases/download/e3342f62-b714-4531-baf2-e8a9c619c984/3c5d613c-b87f-4522-8812-7c43c19938df.mp4",
+    "media_type": "video",
+    "status": "pending",
+    "posted_at": {},
+    "facebook_story": true,
+    "instagram_story": true
   }
 ]
