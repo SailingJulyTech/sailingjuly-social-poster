@@ -7366,10 +7366,17 @@
     },
     "media_url": "https://github.com/SailingJulyTech/sailingjuly-social-poster/releases/download/ab55547f-f4d8-4423-aad3-97348152998c/c1384d27-583b-4ca0-bb67-4e7b3b2dd084.mp4",
     "media_type": "video",
-    "status": "pending",
-    "posted_at": {},
+    "status": "posted",
+    "posted_at": {
+      "facebook": "2026-12-03T04:54:51.562377+00:00",
+      "instagram": "2026-12-03T04:56:33.986522+00:00"
+    },
     "facebook_story": true,
-    "instagram_story": true
+    "instagram_story": true,
+    "last_result": {
+      "facebook": true,
+      "instagram": true
+    }
   },
   {
     "id": "ep18-the-bend-7-one-single-rail-all-the-way",
@@ -7386,10 +7393,17 @@
     },
     "media_url": "https://github.com/SailingJulyTech/sailingjuly-social-poster/releases/download/c116007f-24b8-4ca1-baee-ecd1448896a2/7d5ffedd-a507-487d-a731-07d1858dc3b7.mp4",
     "media_type": "video",
-    "status": "pending",
-    "posted_at": {},
+    "status": "posted",
+    "posted_at": {
+      "facebook": "2026-12-03T04:52:50.308968+00:00",
+      "instagram": "2026-12-03T04:54:10.045681+00:00"
+    },
     "facebook_story": true,
-    "instagram_story": true
+    "instagram_story": true,
+    "last_result": {
+      "facebook": true,
+      "instagram": true
+    }
   },
   {
     "id": "i-still-cant-weld-11-going-to-college-to-learn-to",
@@ -7406,9 +7420,16 @@
     },
     "media_url": "https://github.com/SailingJulyTech/sailingjuly-social-poster/releases/download/bd62e0c4-80ce-4f59-b8e3-0f341523fc31/9002eda3-5b74-48f1-83e1-f7f6baabd44b.mp4",
     "media_type": "video",
-    "status": "pending",
-    "posted_at": {},
+    "status": "posted",
+    "posted_at": {
+      "facebook": "2026-12-03T04:57:07.511983+00:00",
+      "instagram": "2026-12-03T04:59:47.539756+00:00"
+    },
     "facebook_story": true,
-    "instagram_story": true
+    "instagram_story": true,
+    "last_result": {
+      "facebook": true,
+      "instagram": true
+    }
   }
 ]
