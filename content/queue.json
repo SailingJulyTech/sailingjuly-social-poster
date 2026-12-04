@@ -7485,5 +7485,25 @@
       "facebook": true,
       "instagram": true
     }
+  },
+  {
+    "id": "ep18-the-bend-9-the-pipe-bender-was-hiding-under",
+    "scheduled_for": "2026-12-04T22:00:00Z",
+    "platforms": [
+      "facebook",
+      "instagram",
+      "tiktok"
+    ],
+    "caption": "The pipe bender was hiding under the table. Rebuilding a Pearson 34 named July on a budget. Full episode on SailingJuly.",
+    "captions": {
+      "instagram": "The pipe bender was hiding under the table. Rebuilding a Pearson 34 named July on a budget. #sailingjuly #boatrebuild",
+      "tiktok": "The pipe bender was hiding under the table #sailingjuly #boatrebuild"
+    },
+    "media_url": "https://github.com/SailingJulyTech/sailingjuly-social-poster/releases/download/13e59b25-16f1-4026-a8f6-b41a9718e252/e4e59886-12dd-4335-851c-1728124d0d66.mp4",
+    "media_type": "video",
+    "status": "pending",
+    "posted_at": {},
+    "facebook_story": true,
+    "instagram_story": true
   }
 ]
