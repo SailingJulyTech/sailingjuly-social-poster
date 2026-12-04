@@ -7447,10 +7447,17 @@
     },
     "media_url": "https://github.com/SailingJulyTech/sailingjuly-social-poster/releases/download/cf3fa68a-c344-45e2-ad31-de6cf6420f30/20966c12-9347-4928-8656-3b3147cfcb26.mp4",
     "media_type": "video",
-    "status": "pending",
-    "posted_at": {},
+    "status": "posted",
+    "posted_at": {
+      "facebook": "2026-12-04T05:52:51.927413+00:00",
+      "instagram": "2026-12-04T05:54:57.631317+00:00"
+    },
     "facebook_story": true,
-    "instagram_story": true
+    "instagram_story": true,
+    "last_result": {
+      "facebook": true,
+      "instagram": true
+    }
   },
   {
     "id": "ep17-day3-the-arch-15-heat-is-a-magnet-for-liquid",
@@ -7467,9 +7474,16 @@
     },
     "media_url": "https://github.com/SailingJulyTech/sailingjuly-social-poster/releases/download/e3342f62-b714-4531-baf2-e8a9c619c984/3c5d613c-b87f-4522-8812-7c43c19938df.mp4",
     "media_type": "video",
-    "status": "pending",
-    "posted_at": {},
+    "status": "posted",
+    "posted_at": {
+      "facebook": "2026-12-04T05:55:33.899003+00:00",
+      "instagram": "2026-12-04T05:56:45.504375+00:00"
+    },
     "facebook_story": true,
-    "instagram_story": true
+    "instagram_story": true,
+    "last_result": {
+      "facebook": true,
+      "instagram": true
+    }
   }
 ]
