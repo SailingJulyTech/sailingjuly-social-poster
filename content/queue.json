@@ -7532,5 +7532,25 @@
     "posted_at": {},
     "facebook_story": true,
     "instagram_story": true
+  },
+  {
+    "id": "episode-15-57-i-m-really-struggling-to-weld",
+    "scheduled_for": "2026-12-07T22:30:00Z",
+    "platforms": [
+      "facebook",
+      "instagram",
+      "tiktok"
+    ],
+    "caption": "Practising welds on a plate so I can weld the foot of the solar arch. It's not going well yet. SailingJuly, Pearson 34 rebuild.",
+    "captions": {
+      "instagram": "Practising welds on a plate so I can weld the foot of the solar arch. It's not going well yet. SailingJuly, Pearson 34 rebuild. #sailing #boatlife #welding",
+      "tiktok": "Practising welds on a plate so I can weld the foot of the solar arch. It's not going well yet. SailingJuly, Pearson 34 rebuild. #sailing #welding #boatrepair"
+    },
+    "media_url": "https://github.com/SailingJulyTech/sailingjuly-social-poster/releases/download/c09b50b8-a85e-4101-9220-d1e29a6e048c/8da6f7d8-b8c5-4ce5-b5ba-0604b9700781.mp4",
+    "media_type": "video",
+    "status": "pending",
+    "posted_at": {},
+    "facebook_story": true,
+    "instagram_story": true
   }
 ]
