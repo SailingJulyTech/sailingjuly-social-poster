@@ -7512,5 +7512,25 @@
       "facebook": true,
       "instagram": true
     }
+  },
+  {
+    "id": "i-still-cant-weld-12-every-weld-asks-if-i-belong",
+    "scheduled_for": "2026-12-07T22:00:00Z",
+    "platforms": [
+      "facebook",
+      "instagram",
+      "tiktok"
+    ],
+    "caption": "Every repair is another chance to prove I belong here, or that I don't. Rebuilding a Pearson 34 on SailingJuly.",
+    "captions": {
+      "instagram": "Every repair is another chance to prove I belong here, or that I don't. Rebuilding a Pearson 34 on SailingJuly. #sailing #boatlife #welding",
+      "tiktok": "Every repair is another chance to prove I belong here, or that I don't. Rebuilding a Pearson 34 on SailingJuly. #sailing #welding #boatrepair"
+    },
+    "media_url": "https://github.com/SailingJulyTech/sailingjuly-social-poster/releases/download/04a6f626-8b5e-421c-bb1a-d2ae81ca43cd/dae23583-cb3f-4367-9575-c69adcbb5e1b.mp4",
+    "media_type": "video",
+    "status": "pending",
+    "posted_at": {},
+    "facebook_story": true,
+    "instagram_story": true
   }
 ]
