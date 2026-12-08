@@ -7558,5 +7558,25 @@
     "posted_at": {},
     "facebook_story": true,
     "instagram_story": true
+  },
+  {
+    "id": "ep17-day3-the-arch-16-out-of-fear-i-welded-above",
+    "scheduled_for": "2026-12-08T22:00:00Z",
+    "platforms": [
+      "facebook",
+      "instagram",
+      "tiktok"
+    ],
+    "caption": "Welding the solar arch above my head, out of fear. Rebuilding a Pearson 34 named July to sail and dive on a budget. Full episode on SailingJuly.",
+    "captions": {
+      "instagram": "Welding the solar arch above my head, out of fear. Rebuilding a Pearson 34 named July to sail and dive on a budget. Full episode on SailingJuly. #sailing #boatlife",
+      "tiktok": "Welding the solar arch above my head, out of fear. Rebuilding a Pearson 34 named July to sail and dive on a budget. Full episode on SailingJuly. #sailing #welding"
+    },
+    "media_url": "https://github.com/SailingJulyTech/sailingjuly-social-poster/releases/download/9864b398-3d4b-4b11-af16-4a6d04590265/8c495e64-4327-43a1-b2c5-79831acfb156.mp4",
+    "media_type": "video",
+    "status": "pending",
+    "posted_at": {},
+    "facebook_story": true,
+    "instagram_story": true
   }
 ]
