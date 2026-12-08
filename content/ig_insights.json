@@ -1,9 +1,9 @@
 {
-  "pulled_at": "2026-12-01T00:09:03+00:00",
+  "pulled_at": "2026-12-08T00:34:23+00:00",
   "login_type": "instagram",
   "account": {
-    "followers_count": 79,
-    "media_count": 315,
+    "followers_count": 82,
+    "media_count": 323,
     "id": "28248154428208082",
     "online_followers": [],
     "follower_demographics_city": [],
@@ -12,6 +12,190 @@
     "unavailable": {}
   },
   "media": [
+    {
+      "id": "18362916595174287",
+      "timestamp": "2026-12-04T22:29:28+0000",
+      "permalink": "https://www.instagram.com/reel/Dgix1kiBdLM/",
+      "media_product_type": "REELS",
+      "media_type": "VIDEO",
+      "caption": "The pipe bender was hiding under the table. Rebuilding a Pearson 34 named July on a budget. #sailingjuly #boatrebuild",
+      "like_count": 0,
+      "comments_count": 1,
+      "slug": "ep18-the-bend-9-the-pipe-bender-was-hiding-under",
+      "insights": {
+        "views": 186,
+        "reach": 133,
+        "saved": 0,
+        "shares": 0,
+        "total_interactions": 1,
+        "likes": 0,
+        "comments": 1,
+        "ig_reels_avg_watch_time": 8396,
+        "ig_reels_video_view_total_time": 1125175
+      },
+      "unavailable": {}
+    },
+    {
+      "id": "17959274541032922",
+      "timestamp": "2026-12-04T05:56:04+0000",
+      "permalink": "https://www.instagram.com/reel/DghAKEoJqym/",
+      "media_product_type": "REELS",
+      "media_type": "VIDEO",
+      "caption": "Charlie's whole welding lesson comes down to heat. Follow the rebuild of July. #sailingjuly #welding #boatrebuild",
+      "like_count": 0,
+      "comments_count": 1,
+      "slug": "ep17-day3-the-arch-15-heat-is-a-magnet-for-liquid",
+      "insights": {
+        "views": 292,
+        "reach": 251,
+        "saved": 0,
+        "shares": 0,
+        "total_interactions": 1,
+        "likes": 0,
+        "comments": 1,
+        "ig_reels_avg_watch_time": 8257,
+        "ig_reels_video_view_total_time": 2080986
+      },
+      "unavailable": {}
+    },
+    {
+      "id": "18647334523001102",
+      "timestamp": "2026-12-04T05:54:15+0000",
+      "permalink": "https://www.instagram.com/reel/Dgg_9OFp2Gi/",
+      "media_product_type": "REELS",
+      "media_type": "VIDEO",
+      "caption": "Tracing the arch's curve before cutting pipe. Follow the rebuild of July. #sailingjuly #boatrebuild #welding",
+      "like_count": 0,
+      "comments_count": 1,
+      "slug": "ep18-the-bend-8-tracing-the-arch-s-curve-before",
+      "insights": {
+        "views": 164,
+        "reach": 151,
+        "saved": 0,
+        "shares": 0,
+        "total_interactions": 1,
+        "likes": 0,
+        "comments": 1,
+        "ig_reels_avg_watch_time": 5351,
+        "ig_reels_video_view_total_time": 813457
+      },
+      "unavailable": {}
+    },
+    {
+      "id": "18581412727076715",
+      "timestamp": "2026-12-03T04:58:19+0000",
+      "permalink": "https://www.instagram.com/reel/DgeUwEUS0fN/",
+      "media_product_type": "REELS",
+      "media_type": "VIDEO",
+      "caption": "Going To College To Learn To Weld A real welding center, a pro watching, and a first try. #sailboat #boatlife #welding",
+      "like_count": 0,
+      "comments_count": 1,
+      "slug": "i-still-cant-weld-11-going-to-college-to-learn-to",
+      "insights": {
+        "views": 206,
+        "reach": 156,
+        "saved": 0,
+        "shares": 0,
+        "total_interactions": 1,
+        "likes": 0,
+        "comments": 1,
+        "ig_reels_avg_watch_time": 7332,
+        "ig_reels_video_view_total_time": 1143942
+      },
+      "unavailable": {}
+    },
+    {
+      "id": "18072552566787344",
+      "timestamp": "2026-12-03T04:55:37+0000",
+      "permalink": "https://www.instagram.com/reel/DgeUcenuGOk/",
+      "media_product_type": "REELS",
+      "media_type": "VIDEO",
+      "caption": "I'm Not Leaving Until One Weld Looks Decent One goal for the day: a weld Mello can point at. #sailboat #boatlife #welding",
+      "like_count": 0,
+      "comments_count": 1,
+      "slug": "episode-15-56-i-m-not-leaving-until-one",
+      "insights": {
+        "views": 192,
+        "reach": 167,
+        "saved": 1,
+        "shares": 0,
+        "total_interactions": 2,
+        "likes": 0,
+        "comments": 1,
+        "ig_reels_avg_watch_time": 6439,
+        "ig_reels_video_view_total_time": 1094741
+      },
+      "unavailable": {}
+    },
+    {
+      "id": "18117207917198991",
+      "timestamp": "2026-12-03T04:53:21+0000",
+      "permalink": "https://www.instagram.com/reel/DgeUL1ZMlZp/",
+      "media_product_type": "REELS",
+      "media_type": "VIDEO",
+      "caption": "One Single Rail All The Way Around An argument over the rail turns into the better design. #sailboat #boatlife #welding",
+      "like_count": 7,
+      "comments_count": 1,
+      "slug": "ep18-the-bend-7-one-single-rail-all-the-way",
+      "insights": {
+        "views": 2081,
+        "reach": 1578,
+        "saved": 0,
+        "shares": 0,
+        "total_interactions": 8,
+        "likes": 7,
+        "comments": 1,
+        "ig_reels_avg_watch_time": 11297,
+        "ig_reels_video_view_total_time": 17736820
+      },
+      "unavailable": {}
+    },
+    {
+      "id": "18158427985493887",
+      "timestamp": "2026-12-02T04:59:01+0000",
+      "permalink": "https://www.instagram.com/reel/DgbwCVmBBA7/",
+      "media_product_type": "REELS",
+      "media_type": "VIDEO",
+      "caption": "The website said 15. The flow meter didn't read that. One wrong number.\nRebuilding a Pearson 34 named July to sail and dive on a budget. Full episode on SailingJuly.\n#sailing #boatrebuild #welding",
+      "like_count": 1,
+      "comments_count": 1,
+      "slug": "ep17-day3-the-arch-14-one-wrong-number-ruined-my-gas",
+      "insights": {
+        "views": 193,
+        "reach": 170,
+        "saved": 0,
+        "shares": 0,
+        "total_interactions": 2,
+        "likes": 1,
+        "comments": 1,
+        "ig_reels_avg_watch_time": 7983,
+        "ig_reels_video_view_total_time": 1357230
+      },
+      "unavailable": {}
+    },
+    {
+      "id": "18123763256053125",
+      "timestamp": "2026-12-01T07:16:54+0000",
+      "permalink": "https://www.instagram.com/reel/DgZbCCbANVt/",
+      "media_product_type": "REELS",
+      "media_type": "VIDEO",
+      "caption": "Charlie's whole welding lesson comes down to heat: metal flows where it's hottest. #welding #aluminum #sailboat #sailingjuly",
+      "like_count": 16,
+      "comments_count": 1,
+      "slug": "ep17-day3-the-arch-13-metal-flows-to-where-it-s",
+      "insights": {
+        "views": 1833,
+        "reach": 1505,
+        "saved": 1,
+        "shares": 0,
+        "total_interactions": 19,
+        "likes": 16,
+        "comments": 1,
+        "ig_reels_avg_watch_time": 13765,
+        "ig_reels_video_view_total_time": 21075255
+      },
+      "unavailable": {}
+    },
     {
       "id": "17872421481658117",
       "timestamp": "2026-11-30T04:11:41+0000",
@@ -23,15 +207,15 @@
       "comments_count": 1,
       "slug": "episode-15-55-learning-to-see-the-weld-puddle",
       "insights": {
-        "views": 427,
-        "reach": 381,
+        "views": 447,
+        "reach": 397,
         "saved": 0,
         "shares": 0,
         "total_interactions": 4,
         "likes": 3,
         "comments": 1,
-        "ig_reels_avg_watch_time": 9130,
-        "ig_reels_video_view_total_time": 3515077
+        "ig_reels_avg_watch_time": 9336,
+        "ig_reels_video_view_total_time": 3753283
       },
       "unavailable": {}
     },
@@ -46,15 +230,15 @@
       "comments_count": 1,
       "slug": "episode-12-29-somebody-unplugged-the-battery-charger",
       "insights": {
-        "views": 208,
-        "reach": 196,
+        "views": 219,
+        "reach": 201,
         "saved": 0,
         "shares": 0,
         "total_interactions": 1,
         "likes": 0,
         "comments": 1,
-        "ig_reels_avg_watch_time": 6760,
-        "ig_reels_video_view_total_time": 1331739
+        "ig_reels_avg_watch_time": 7194,
+        "ig_reels_video_view_total_time": 1474870
       },
       "unavailable": {}
     },
@@ -69,15 +253,15 @@
       "comments_count": 1,
       "slug": "ep17-day3-the-arch-12-charlie-said-stop-i-said-hell",
       "insights": {
-        "views": 1880,
-        "reach": 1456,
+        "views": 1917,
+        "reach": 1493,
         "saved": 0,
         "shares": 0,
         "total_interactions": 14,
         "likes": 12,
         "comments": 1,
-        "ig_reels_avg_watch_time": 20838,
-        "ig_reels_video_view_total_time": 31069578
+        "ig_reels_avg_watch_time": 20720,
+        "ig_reels_video_view_total_time": 31599146
       },
       "unavailable": {}
     },
@@ -92,15 +276,15 @@
       "comments_count": 1,
       "slug": "ep17-day3-the-arch-11-three-people-to-carry-one-arch",
       "insights": {
-        "views": 151,
-        "reach": 136,
+        "views": 158,
+        "reach": 140,
         "saved": 0,
         "shares": 0,
         "total_interactions": 1,
         "likes": 0,
         "comments": 1,
-        "ig_reels_avg_watch_time": 5377,
-        "ig_reels_video_view_total_time": 731297
+        "ig_reels_avg_watch_time": 5644,
+        "ig_reels_video_view_total_time": 790223
       },
       "unavailable": {}
     },
@@ -115,15 +299,15 @@
       "comments_count": 1,
       "slug": "ep17-day3-the-arch-11-three-people-to-carry-one-arch",
       "insights": {
-        "views": 243,
-        "reach": 225,
+        "views": 248,
+        "reach": 229,
         "saved": 0,
         "shares": 0,
         "total_interactions": 1,
         "likes": 0,
         "comments": 1,
-        "ig_reels_avg_watch_time": 6614,
-        "ig_reels_video_view_total_time": 1494953
+        "ig_reels_avg_watch_time": 6676,
+        "ig_reels_video_view_total_time": 1535648
       },
       "unavailable": {}
     },
@@ -138,15 +322,15 @@
       "comments_count": 3,
       "slug": "episode-12-28-the-fridge-was-draining-my-boat",
       "insights": {
-        "views": 2055,
-        "reach": 1466,
+        "views": 2065,
+        "reach": 1472,
         "saved": 1,
         "shares": 0,
         "total_interactions": 18,
         "likes": 14,
         "comments": 3,
-        "ig_reels_avg_watch_time": 11240,
-        "ig_reels_video_view_total_time": 16759312
+        "ig_reels_avg_watch_time": 11215,
+        "ig_reels_video_view_total_time": 16823601
       },
       "unavailable": {}
     },
@@ -161,15 +345,15 @@
       "comments_count": 1,
       "slug": "ep18-the-bend-6-we-re-zigzagging-the-back-of",
       "insights": {
-        "views": 382,
-        "reach": 347,
+        "views": 388,
+        "reach": 353,
         "saved": 0,
         "shares": 0,
         "total_interactions": 1,
         "likes": 0,
         "comments": 1,
-        "ig_reels_avg_watch_time": 7557,
-        "ig_reels_video_view_total_time": 2614928
+        "ig_reels_avg_watch_time": 7571,
+        "ig_reels_video_view_total_time": 2665329
       },
       "unavailable": {}
     },
@@ -184,15 +368,15 @@
       "comments_count": 1,
       "slug": "ep17-day1-so-many-steps-10-flexing-on-my-little-brother-at",
       "insights": {
-        "views": 132,
-        "reach": 120,
+        "views": 136,
+        "reach": 122,
         "saved": 0,
         "shares": 0,
         "total_interactions": 1,
         "likes": 0,
         "comments": 1,
-        "ig_reels_avg_watch_time": 4554,
-        "ig_reels_video_view_total_time": 551128
+        "ig_reels_avg_watch_time": 4618,
+        "ig_reels_video_view_total_time": 572648
       },
       "unavailable": {}
     },
@@ -207,15 +391,15 @@
       "comments_count": 2,
       "slug": "episode-16-22-my-weld-didn-t-even-hold",
       "insights": {
-        "views": 314,
-        "reach": 279,
+        "views": 317,
+        "reach": 283,
         "saved": 0,
         "shares": 0,
         "total_interactions": 2,
         "likes": 0,
         "comments": 2,
-        "ig_reels_avg_watch_time": 9656,
-        "ig_reels_video_view_total_time": 2665247
+        "ig_reels_avg_watch_time": 9581,
+        "ig_reels_video_view_total_time": 2673230
       },
       "unavailable": {}
     },
@@ -230,15 +414,15 @@
       "comments_count": 1,
       "slug": "ep17-day3-the-arch-10-the-arch-is-in-now-comes",
       "insights": {
-        "views": 1634,
-        "reach": 1312,
+        "views": 1637,
+        "reach": 1314,
         "saved": 0,
         "shares": 0,
         "total_interactions": 4,
         "likes": 3,
         "comments": 1,
-        "ig_reels_avg_watch_time": 9148,
-        "ig_reels_video_view_total_time": 12112407
+        "ig_reels_avg_watch_time": 9127,
+        "ig_reels_video_view_total_time": 12120980
       },
       "unavailable": {}
     },
@@ -249,19 +433,19 @@
       "media_product_type": "REELS",
       "media_type": "VIDEO",
       "caption": "Practicing the bottom plate weld for the solar arch foot. Rebuilding a Pearson 34 named July to sail and dive on a budget. Full episode on SailingJuly. #sailingjuly #sailboat",
-      "like_count": 19,
-      "comments_count": 4,
+      "like_count": 20,
+      "comments_count": 5,
       "slug": "episode-16-21-one-more-pass-at-the-bottom",
       "insights": {
-        "views": 2121,
-        "reach": 1634,
+        "views": 2225,
+        "reach": 1718,
         "saved": 0,
         "shares": 15,
-        "total_interactions": 38,
-        "likes": 19,
-        "comments": 4,
-        "ig_reels_avg_watch_time": 23277,
-        "ig_reels_video_view_total_time": 38756953
+        "total_interactions": 40,
+        "likes": 20,
+        "comments": 5,
+        "ig_reels_avg_watch_time": 22670,
+        "ig_reels_video_view_total_time": 39673878
       },
       "unavailable": {}
     },
@@ -276,15 +460,15 @@
       "comments_count": 1,
       "slug": "i-still-cant-weld-10-charlie-s-out-with-a-herniated",
       "insights": {
-        "views": 188,
-        "reach": 175,
+        "views": 192,
+        "reach": 177,
         "saved": 0,
         "shares": 0,
         "total_interactions": 1,
         "likes": 0,
         "comments": 1,
-        "ig_reels_avg_watch_time": 5968,
-        "ig_reels_video_view_total_time": 1050487
+        "ig_reels_avg_watch_time": 6120,
+        "ig_reels_video_view_total_time": 1095553
       },
       "unavailable": {}
     },
@@ -299,15 +483,15 @@
       "comments_count": 1,
       "slug": "episode-12-27-is-water-coming-into-the-boat",
       "insights": {
-        "views": 228,
-        "reach": 209,
+        "views": 230,
+        "reach": 211,
         "saved": 0,
         "shares": 0,
         "total_interactions": 2,
         "likes": 1,
         "comments": 1,
         "ig_reels_avg_watch_time": 6627,
-        "ig_reels_video_view_total_time": 1411667
+        "ig_reels_video_view_total_time": 1431447
       },
       "unavailable": {}
     },
@@ -322,15 +506,15 @@
       "comments_count": 2,
       "slug": "episode-16-20-solar-panels-and-a-dinghy-on",
       "insights": {
-        "views": 271,
-        "reach": 232,
+        "views": 275,
+        "reach": 235,
         "saved": 1,
         "shares": 0,
         "total_interactions": 6,
         "likes": 3,
         "comments": 2,
-        "ig_reels_avg_watch_time": 6645,
-        "ig_reels_video_view_total_time": 1555150
+        "ig_reels_avg_watch_time": 6660,
+        "ig_reels_video_view_total_time": 1585165
       },
       "unavailable": {}
     },
@@ -345,15 +529,15 @@
       "comments_count": 2,
       "slug": "ep17-day3-the-arch-9-the-first-real-weld-on-the",
       "insights": {
-        "views": 475,
-        "reach": 379,
+        "views": 478,
+        "reach": 380,
         "saved": 0,
         "shares": 0,
         "total_interactions": 5,
         "likes": 3,
         "comments": 2,
-        "ig_reels_avg_watch_time": 9651,
-        "ig_reels_video_view_total_time": 3677382
+        "ig_reels_avg_watch_time": 9704,
+        "ig_reels_video_view_total_time": 3706934
       },
       "unavailable": {}
     },
@@ -368,15 +552,15 @@
       "comments_count": 1,
       "slug": "ep18-the-bend-5-no-arch-no-solar-boat-stays",
       "insights": {
-        "views": 182,
-        "reach": 160,
+        "views": 185,
+        "reach": 162,
         "saved": 0,
         "shares": 0,
         "total_interactions": 2,
         "likes": 1,
         "comments": 1,
-        "ig_reels_avg_watch_time": 5527,
-        "ig_reels_video_view_total_time": 900956
+        "ig_reels_avg_watch_time": 5506,
+        "ig_reels_video_view_total_time": 908567
       },
       "unavailable": {}
     },
@@ -391,15 +575,15 @@
       "comments_count": 1,
       "slug": "ep17-day1-so-many-steps-9-sailing-my-new-boat-home-at",
       "insights": {
-        "views": 1271,
-        "reach": 1023,
+        "views": 1275,
+        "reach": 1029,
         "saved": 2,
         "shares": 0,
         "total_interactions": 26,
         "likes": 23,
         "comments": 1,
-        "ig_reels_avg_watch_time": 14796,
-        "ig_reels_video_view_total_time": 15092644
+        "ig_reels_avg_watch_time": 14785,
+        "ig_reels_video_view_total_time": 15155248
       },
       "unavailable": {}
     },
@@ -414,15 +598,15 @@
       "comments_count": 1,
       "slug": "ep17-day2-it-was-the-gas-3-three-rules-that-cost-me-an",
       "insights": {
-        "views": 332,
-        "reach": 283,
+        "views": 335,
+        "reach": 286,
         "saved": 0,
         "shares": 0,
         "total_interactions": 4,
         "likes": 3,
         "comments": 1,
-        "ig_reels_avg_watch_time": 7096,
-        "ig_reels_video_view_total_time": 2008228
+        "ig_reels_avg_watch_time": 7078,
+        "ig_reels_video_view_total_time": 2024334
       },
       "unavailable": {}
     },
@@ -433,19 +617,19 @@
       "media_product_type": "REELS",
       "media_type": "VIDEO",
       "caption": "Every weld I put in just falls off. Welding sideways on the boat, gravity wins every time.\nRebuilding a Pearson 34 named July. #sailing #boatrebuild #shorts",
-      "like_count": 33,
-      "comments_count": 11,
+      "like_count": 35,
+      "comments_count": 12,
       "slug": "ep17-day3-the-arch-8-every-weld-i-put-in-just",
       "insights": {
-        "views": 4205,
-        "reach": 2827,
+        "views": 4363,
+        "reach": 2917,
         "saved": 1,
         "shares": 3,
-        "total_interactions": 49,
-        "likes": 33,
-        "comments": 11,
-        "ig_reels_avg_watch_time": 13560,
-        "ig_reels_video_view_total_time": 38158377
+        "total_interactions": 52,
+        "likes": 35,
+        "comments": 12,
+        "ig_reels_avg_watch_time": 13691,
+        "ig_reels_video_view_total_time": 39761161
       },
       "unavailable": {}
     },
@@ -460,15 +644,15 @@
       "comments_count": 1,
       "slug": "ep17-day1-so-many-steps-8-i-still-haven-t-dived-from",
       "insights": {
-        "views": 214,
-        "reach": 194,
+        "views": 217,
+        "reach": 197,
         "saved": 0,
         "shares": 0,
         "total_interactions": 3,
         "likes": 2,
         "comments": 1,
-        "ig_reels_avg_watch_time": 8856,
-        "ig_reels_video_view_total_time": 1744662
+        "ig_reels_avg_watch_time": 8757,
+        "ig_reels_video_view_total_time": 1751485
       },
       "unavailable": {}
     },
@@ -483,15 +667,15 @@
       "comments_count": 1,
       "slug": "ep17-day1-so-many-steps-8-i-still-haven-t-dived-from",
       "insights": {
-        "views": 259,
-        "reach": 231,
+        "views": 263,
+        "reach": 234,
         "saved": 0,
         "shares": 0,
         "total_interactions": 4,
         "likes": 3,
         "comments": 1,
-        "ig_reels_avg_watch_time": 5638,
-        "ig_reels_video_view_total_time": 1313655
+        "ig_reels_avg_watch_time": 5673,
+        "ig_reels_video_view_total_time": 1338922
       },
       "unavailable": {}
     },
@@ -506,15 +690,15 @@
       "comments_count": 1,
       "slug": "ep17-day3-the-arch-7-my-welds-keep-falling-off-the",
       "insights": {
-        "views": 345,
-        "reach": 283,
+        "views": 348,
+        "reach": 286,
         "saved": 0,
         "shares": 0,
         "total_interactions": 2,
         "likes": 1,
         "comments": 1,
-        "ig_reels_avg_watch_time": 10095,
-        "ig_reels_video_view_total_time": 2846910
+        "ig_reels_avg_watch_time": 10011,
+        "ig_reels_video_view_total_time": 2853334
       },
       "unavailable": {}
     },
@@ -529,15 +713,15 @@
       "comments_count": 1,
       "slug": "ep18-the-bend-3-charlie-won-t-let-me-cut",
       "insights": {
-        "views": 522,
+        "views": 526,
         "reach": 455,
         "saved": 0,
         "shares": 0,
         "total_interactions": 6,
         "likes": 5,
         "comments": 1,
-        "ig_reels_avg_watch_time": 11780,
-        "ig_reels_video_view_total_time": 5525192
+        "ig_reels_avg_watch_time": 11830,
+        "ig_reels_video_view_total_time": 5583858
       },
       "unavailable": {}
     },
@@ -552,15 +736,15 @@
       "comments_count": 1,
       "slug": "ep17-day3-the-arch-6-scared-to-weld-the-arch-myself",
       "insights": {
-        "views": 1078,
-        "reach": 896,
+        "views": 1081,
+        "reach": 898,
         "saved": 1,
         "shares": 0,
         "total_interactions": 17,
         "likes": 15,
         "comments": 1,
-        "ig_reels_avg_watch_time": 14410,
-        "ig_reels_video_view_total_time": 12854564
+        "ig_reels_avg_watch_time": 14438,
+        "ig_reels_video_view_total_time": 12907898
       },
       "unavailable": {}
     },
@@ -575,15 +759,15 @@
       "comments_count": 1,
       "slug": "ep17-day1-so-many-steps-7-no-shore-power-no-anchor-no",
       "insights": {
-        "views": 196,
-        "reach": 179,
+        "views": 199,
+        "reach": 181,
         "saved": 0,
         "shares": 0,
         "total_interactions": 3,
         "likes": 2,
         "comments": 1,
-        "ig_reels_avg_watch_time": 4459,
-        "ig_reels_video_view_total_time": 798314
+        "ig_reels_avg_watch_time": 4480,
+        "ig_reels_video_view_total_time": 811040
       },
       "unavailable": {}
     },
@@ -598,15 +782,15 @@
       "comments_count": 1,
       "slug": "ep17-day1-so-many-steps-7-no-shore-power-no-anchor-no",
       "insights": {
-        "views": 1258,
+        "views": 1261,
         "reach": 1096,
         "saved": 1,
         "shares": 0,
         "total_interactions": 9,
         "likes": 7,
         "comments": 1,
-        "ig_reels_avg_watch_time": 15224,
-        "ig_reels_video_view_total_time": 16731826
+        "ig_reels_avg_watch_time": 15269,
+        "ig_reels_video_view_total_time": 16811375
       },
       "unavailable": {}
     },
@@ -621,15 +805,15 @@
       "comments_count": 1,
       "slug": "ep18-the-bend-2-waves-turn-a-400-pound-dinghy",
       "insights": {
-        "views": 185,
-        "reach": 177,
+        "views": 188,
+        "reach": 179,
         "saved": 0,
         "shares": 0,
         "total_interactions": 2,
         "likes": 1,
         "comments": 1,
-        "ig_reels_avg_watch_time": 4340,
-        "ig_reels_video_view_total_time": 772658
+        "ig_reels_avg_watch_time": 4482,
+        "ig_reels_video_view_total_time": 806845
       },
       "unavailable": {}
     },
@@ -644,15 +828,15 @@
       "comments_count": 3,
       "slug": "ep17-day1-so-many-steps-6-my-first-sail-on-my-own",
       "insights": {
-        "views": 333,
-        "reach": 292,
+        "views": 335,
+        "reach": 294,
         "saved": 0,
         "shares": 0,
         "total_interactions": 14,
         "likes": 11,
         "comments": 3,
-        "ig_reels_avg_watch_time": 9002,
-        "ig_reels_video_view_total_time": 2646606
+        "ig_reels_avg_watch_time": 8988,
+        "ig_reels_video_view_total_time": 2660503
       },
       "unavailable": {}
     },
@@ -667,15 +851,15 @@
       "comments_count": 1,
       "slug": "ep18-the-bend-1-bending-the-arch-s-back-legs",
       "insights": {
-        "views": 234,
-        "reach": 216,
+        "views": 236,
+        "reach": 218,
         "saved": 0,
         "shares": 0,
         "total_interactions": 2,
         "likes": 1,
         "comments": 1,
-        "ig_reels_avg_watch_time": 4595,
-        "ig_reels_video_view_total_time": 997215
+        "ig_reels_avg_watch_time": 4585,
+        "ig_reels_video_view_total_time": 1004231
       },
       "unavailable": {}
     },
@@ -690,15 +874,15 @@
       "comments_count": 1,
       "slug": "ep17-day2-it-was-the-gas-2-welding-down-almost-beat-me",
       "insights": {
-        "views": 314,
-        "reach": 280,
+        "views": 316,
+        "reach": 283,
         "saved": 0,
         "shares": 0,
         "total_interactions": 7,
         "likes": 6,
         "comments": 1,
-        "ig_reels_avg_watch_time": 8596,
-        "ig_reels_video_view_total_time": 2424227
+        "ig_reels_avg_watch_time": 8544,
+        "ig_reels_video_view_total_time": 2426500
       },
       "unavailable": {}
     },
@@ -713,15 +897,15 @@
       "comments_count": 4,
       "slug": "ep17-day1-so-many-steps-5-the-marina-wants-3-800-not",
       "insights": {
-        "views": 2733,
-        "reach": 1791,
+        "views": 2736,
+        "reach": 1794,
         "saved": 1,
         "shares": 0,
         "total_interactions": 13,
         "likes": 8,
         "comments": 4,
-        "ig_reels_avg_watch_time": 18697,
-        "ig_reels_video_view_total_time": 34628557
+        "ig_reels_avg_watch_time": 18687,
+        "ig_reels_video_view_total_time": 34665384
       },
       "unavailable": {}
     },
@@ -736,15 +920,15 @@
       "comments_count": 1,
       "slug": "ep17-day1-so-many-steps-4-my-first-sailing-lesson-blew-my",
       "insights": {
-        "views": 191,
-        "reach": 169,
+        "views": 192,
+        "reach": 170,
         "saved": 0,
         "shares": 0,
         "total_interactions": 8,
         "likes": 7,
         "comments": 1,
-        "ig_reels_avg_watch_time": 5316,
-        "ig_reels_video_view_total_time": 930384
+        "ig_reels_avg_watch_time": 5410,
+        "ig_reels_video_view_total_time": 952278
       },
       "unavailable": {}
     },
@@ -759,15 +943,15 @@
       "comments_count": 1,
       "slug": "ep17-day3-the-arch-4-gravity-keeps-pulling-my-weld-off",
       "insights": {
-        "views": 252,
-        "reach": 225,
+        "views": 254,
+        "reach": 226,
         "saved": 0,
         "shares": 0,
         "total_interactions": 3,
         "likes": 2,
         "comments": 1,
-        "ig_reels_avg_watch_time": 8346,
-        "ig_reels_video_view_total_time": 1894746
+        "ig_reels_avg_watch_time": 8465,
+        "ig_reels_video_view_total_time": 1930106
       },
       "unavailable": {}
     },
@@ -782,15 +966,15 @@
       "comments_count": 1,
       "slug": "ep17-day3-the-arch-3-i-m-scared-to-weld-my",
       "insights": {
-        "views": 1958,
-        "reach": 1608,
+        "views": 1959,
+        "reach": 1610,
         "saved": 0,
         "shares": 0,
         "total_interactions": 30,
         "likes": 29,
         "comments": 1,
-        "ig_reels_avg_watch_time": 24426,
-        "ig_reels_video_view_total_time": 39840427
+        "ig_reels_avg_watch_time": 24413,
+        "ig_reels_video_view_total_time": 39842319
       },
       "unavailable": {}
     },
@@ -805,15 +989,15 @@
       "comments_count": 1,
       "slug": "ep17-day1-so-many-steps-3-it-took-a-month-to-weld",
       "insights": {
-        "views": 1828,
-        "reach": 1442,
+        "views": 1830,
+        "reach": 1444,
         "saved": 1,
         "shares": 1,
         "total_interactions": 29,
         "likes": 26,
         "comments": 1,
-        "ig_reels_avg_watch_time": 9716,
-        "ig_reels_video_view_total_time": 13885224
+        "ig_reels_avg_watch_time": 9713,
+        "ig_reels_video_view_total_time": 13900158
       },
       "unavailable": {}
     },
@@ -828,15 +1012,15 @@
       "comments_count": 1,
       "slug": "sailingjuly-overview-9-she-s-going-to-lagos-nigeria",
       "insights": {
-        "views": 230,
-        "reach": 209,
+        "views": 231,
+        "reach": 210,
         "saved": 0,
         "shares": 0,
         "total_interactions": 1,
         "likes": 0,
         "comments": 1,
-        "ig_reels_avg_watch_time": 4963,
-        "ig_reels_video_view_total_time": 1032323
+        "ig_reels_avg_watch_time": 4949,
+        "ig_reels_video_view_total_time": 1034534
       },
       "unavailable": {}
     },
@@ -851,7 +1035,7 @@
       "comments_count": 1,
       "slug": "ep17-day2-it-was-the-gas-1-i-forgot-a-glove-and-welded",
       "insights": {
-        "views": 1467,
+        "views": 1468,
         "reach": 1152,
         "saved": 0,
         "shares": 0,
@@ -859,7 +1043,7 @@
         "likes": 20,
         "comments": 1,
         "ig_reels_avg_watch_time": 13913,
-        "ig_reels_video_view_total_time": 16279019
+        "ig_reels_video_view_total_time": 16292847
       },
       "unavailable": {}
     },
@@ -874,15 +1058,15 @@
       "comments_count": 1,
       "slug": "ep17-day3-the-arch-2-three-guys-one-arch-one-tight",
       "insights": {
-        "views": 187,
-        "reach": 173,
+        "views": 188,
+        "reach": 174,
         "saved": 0,
         "shares": 0,
         "total_interactions": 1,
         "likes": 0,
         "comments": 1,
-        "ig_reels_avg_watch_time": 5360,
-        "ig_reels_video_view_total_time": 948747
+        "ig_reels_avg_watch_time": 5366,
+        "ig_reels_video_view_total_time": 955192
       },
       "unavailable": {}
     },
@@ -897,15 +1081,15 @@
       "comments_count": 1,
       "slug": "episode-12-26-i-want-the-whole-3-800",
       "insights": {
-        "views": 2375,
-        "reach": 1718,
+        "views": 2395,
+        "reach": 1721,
         "saved": 0,
         "shares": 2,
         "total_interactions": 19,
         "likes": 16,
         "comments": 1,
-        "ig_reels_avg_watch_time": 16816,
-        "ig_reels_video_view_total_time": 29176318
+        "ig_reels_avg_watch_time": 16845,
+        "ig_reels_video_view_total_time": 29429348
       },
       "unavailable": {}
     },
@@ -920,15 +1104,15 @@
       "comments_count": 1,
       "slug": "ep17-day1-so-many-steps-2-the-welder-disappeared-on-my-4",
       "insights": {
-        "views": 953,
-        "reach": 727,
+        "views": 956,
+        "reach": 728,
         "saved": 0,
         "shares": 0,
         "total_interactions": 6,
         "likes": 5,
         "comments": 1,
-        "ig_reels_avg_watch_time": 14461,
-        "ig_reels_video_view_total_time": 10701271
+        "ig_reels_avg_watch_time": 14488,
+        "ig_reels_video_view_total_time": 10735835
       },
       "unavailable": {}
     },
@@ -943,15 +1127,15 @@
       "comments_count": 1,
       "slug": "ep17-day1-so-many-steps-1-the-marina-wants-her-gone",
       "insights": {
-        "views": 184,
-        "reach": 156,
+        "views": 187,
+        "reach": 157,
         "saved": 0,
         "shares": 0,
         "total_interactions": 3,
         "likes": 2,
         "comments": 1,
-        "ig_reels_avg_watch_time": 6461,
-        "ig_reels_video_view_total_time": 1040308
+        "ig_reels_avg_watch_time": 6592,
+        "ig_reels_video_view_total_time": 1068038
       },
       "unavailable": {}
     },
@@ -966,15 +1150,15 @@
       "comments_count": 1,
       "slug": "i-still-cant-weld-9-a-welder-took-my-money-and",
       "insights": {
-        "views": 209,
-        "reach": 161,
+        "views": 210,
+        "reach": 162,
         "saved": 0,
         "shares": 0,
         "total_interactions": 3,
         "likes": 1,
         "comments": 1,
-        "ig_reels_avg_watch_time": 10020,
-        "ig_reels_video_view_total_time": 1613334
+        "ig_reels_avg_watch_time": 9996,
+        "ig_reels_video_view_total_time": 1619476
       },
       "unavailable": {}
     },
@@ -7175,15 +7359,15 @@
       "slug": null,
       "insights": {},
       "unavailable": {
-        "views": "400 Client Error: Bad Request for url: https://graph.instagram.com/v19.0/18358181500131942/insights?metric=views&access_token=IGAGPBo5kzUqRBZAGJFaFM0c1drXy01QlhPSVlfeWhTakJjX0FFTFBsajI5cmdsQUN3djBiYlB",
-        "reach": "400 Client Error: Bad Request for url: https://graph.instagram.com/v19.0/18358181500131942/insights?metric=reach&access_token=IGAGPBo5kzUqRBZAGJFaFM0c1drXy01QlhPSVlfeWhTakJjX0FFTFBsajI5cmdsQUN3djBiYlB",
-        "saved": "400 Client Error: Bad Request for url: https://graph.instagram.com/v19.0/18358181500131942/insights?metric=saved&access_token=IGAGPBo5kzUqRBZAGJFaFM0c1drXy01QlhPSVlfeWhTakJjX0FFTFBsajI5cmdsQUN3djBiYlB",
-        "shares": "400 Client Error: Bad Request for url: https://graph.instagram.com/v19.0/18358181500131942/insights?metric=shares&access_token=IGAGPBo5kzUqRBZAGJFaFM0c1drXy01QlhPSVlfeWhTakJjX0FFTFBsajI5cmdsQUN3djBiYl",
-        "total_interactions": "400 Client Error: Bad Request for url: https://graph.instagram.com/v19.0/18358181500131942/insights?metric=total_interactions&access_token=IGAGPBo5kzUqRBZAGJFaFM0c1drXy01QlhPSVlfeWhTakJjX0FFTFBsajI5cm",
-        "likes": "400 Client Error: Bad Request for url: https://graph.instagram.com/v19.0/18358181500131942/insights?metric=likes&access_token=IGAGPBo5kzUqRBZAGJFaFM0c1drXy01QlhPSVlfeWhTakJjX0FFTFBsajI5cmdsQUN3djBiYlB",
-        "comments": "400 Client Error: Bad Request for url: https://graph.instagram.com/v19.0/18358181500131942/insights?metric=comments&access_token=IGAGPBo5kzUqRBZAGJFaFM0c1drXy01QlhPSVlfeWhTakJjX0FFTFBsajI5cmdsQUN3djBi",
-        "ig_reels_avg_watch_time": "400 Client Error: Bad Request for url: https://graph.instagram.com/v19.0/18358181500131942/insights?metric=ig_reels_avg_watch_time&access_token=IGAGPBo5kzUqRBZAGJFaFM0c1drXy01QlhPSVlfeWhTakJjX0FFTFBsa",
-        "ig_reels_video_view_total_time": "400 Client Error: Bad Request for url: https://graph.instagram.com/v19.0/18358181500131942/insights?metric=ig_reels_video_view_total_time&access_token=IGAGPBo5kzUqRBZAGJFaFM0c1drXy01QlhPSVlfeWhTakJjX0"
+        "views": "400 Client Error: Bad Request for url: https://graph.instagram.com/v19.0/18358181500131942/insights?metric=views&access_token=IGAGPBo5kzUqRBZAGZAUZAHhrRVA0dXZAWUWhIRkdpWnhJV0JHaExJQ2taRjRDN0k4WUQ4X0sx",
+        "reach": "400 Client Error: Bad Request for url: https://graph.instagram.com/v19.0/18358181500131942/insights?metric=reach&access_token=IGAGPBo5kzUqRBZAGZAUZAHhrRVA0dXZAWUWhIRkdpWnhJV0JHaExJQ2taRjRDN0k4WUQ4X0sx",
+        "saved": "400 Client Error: Bad Request for url: https://graph.instagram.com/v19.0/18358181500131942/insights?metric=saved&access_token=IGAGPBo5kzUqRBZAGZAUZAHhrRVA0dXZAWUWhIRkdpWnhJV0JHaExJQ2taRjRDN0k4WUQ4X0sx",
+        "shares": "400 Client Error: Bad Request for url: https://graph.instagram.com/v19.0/18358181500131942/insights?metric=shares&access_token=IGAGPBo5kzUqRBZAGZAUZAHhrRVA0dXZAWUWhIRkdpWnhJV0JHaExJQ2taRjRDN0k4WUQ4X0s",
+        "total_interactions": "400 Client Error: Bad Request for url: https://graph.instagram.com/v19.0/18358181500131942/insights?metric=total_interactions&access_token=IGAGPBo5kzUqRBZAGZAUZAHhrRVA0dXZAWUWhIRkdpWnhJV0JHaExJQ2taRjR",
+        "likes": "400 Client Error: Bad Request for url: https://graph.instagram.com/v19.0/18358181500131942/insights?metric=likes&access_token=IGAGPBo5kzUqRBZAGZAUZAHhrRVA0dXZAWUWhIRkdpWnhJV0JHaExJQ2taRjRDN0k4WUQ4X0sx",
+        "comments": "400 Client Error: Bad Request for url: https://graph.instagram.com/v19.0/18358181500131942/insights?metric=comments&access_token=IGAGPBo5kzUqRBZAGZAUZAHhrRVA0dXZAWUWhIRkdpWnhJV0JHaExJQ2taRjRDN0k4WUQ4X",
+        "ig_reels_avg_watch_time": "400 Client Error: Bad Request for url: https://graph.instagram.com/v19.0/18358181500131942/insights?metric=ig_reels_avg_watch_time&access_token=IGAGPBo5kzUqRBZAGZAUZAHhrRVA0dXZAWUWhIRkdpWnhJV0JHaExJQ2",
+        "ig_reels_video_view_total_time": "400 Client Error: Bad Request for url: https://graph.instagram.com/v19.0/18358181500131942/insights?metric=ig_reels_video_view_total_time&access_token=IGAGPBo5kzUqRBZAGZAUZAHhrRVA0dXZAWUWhIRkdpWnhJV0J"
       }
     },
     {
@@ -7198,13 +7382,13 @@
       "slug": null,
       "insights": {},
       "unavailable": {
-        "views": "400 Client Error: Bad Request for url: https://graph.instagram.com/v19.0/18131550700400866/insights?metric=views&access_token=IGAGPBo5kzUqRBZAGJFaFM0c1drXy01QlhPSVlfeWhTakJjX0FFTFBsajI5cmdsQUN3djBiYlB",
-        "reach": "400 Client Error: Bad Request for url: https://graph.instagram.com/v19.0/18131550700400866/insights?metric=reach&access_token=IGAGPBo5kzUqRBZAGJFaFM0c1drXy01QlhPSVlfeWhTakJjX0FFTFBsajI5cmdsQUN3djBiYlB",
-        "saved": "400 Client Error: Bad Request for url: https://graph.instagram.com/v19.0/18131550700400866/insights?metric=saved&access_token=IGAGPBo5kzUqRBZAGJFaFM0c1drXy01QlhPSVlfeWhTakJjX0FFTFBsajI5cmdsQUN3djBiYlB",
-        "shares": "400 Client Error: Bad Request for url: https://graph.instagram.com/v19.0/18131550700400866/insights?metric=shares&access_token=IGAGPBo5kzUqRBZAGJFaFM0c1drXy01QlhPSVlfeWhTakJjX0FFTFBsajI5cmdsQUN3djBiYl",
-        "total_interactions": "400 Client Error: Bad Request for url: https://graph.instagram.com/v19.0/18131550700400866/insights?metric=total_interactions&access_token=IGAGPBo5kzUqRBZAGJFaFM0c1drXy01QlhPSVlfeWhTakJjX0FFTFBsajI5cm",
-        "likes": "400 Client Error: Bad Request for url: https://graph.instagram.com/v19.0/18131550700400866/insights?metric=likes&access_token=IGAGPBo5kzUqRBZAGJFaFM0c1drXy01QlhPSVlfeWhTakJjX0FFTFBsajI5cmdsQUN3djBiYlB",
-        "comments": "400 Client Error: Bad Request for url: https://graph.instagram.com/v19.0/18131550700400866/insights?metric=comments&access_token=IGAGPBo5kzUqRBZAGJFaFM0c1drXy01QlhPSVlfeWhTakJjX0FFTFBsajI5cmdsQUN3djBi"
+        "views": "400 Client Error: Bad Request for url: https://graph.instagram.com/v19.0/18131550700400866/insights?metric=views&access_token=IGAGPBo5kzUqRBZAGZAUZAHhrRVA0dXZAWUWhIRkdpWnhJV0JHaExJQ2taRjRDN0k4WUQ4X0sx",
+        "reach": "400 Client Error: Bad Request for url: https://graph.instagram.com/v19.0/18131550700400866/insights?metric=reach&access_token=IGAGPBo5kzUqRBZAGZAUZAHhrRVA0dXZAWUWhIRkdpWnhJV0JHaExJQ2taRjRDN0k4WUQ4X0sx",
+        "saved": "400 Client Error: Bad Request for url: https://graph.instagram.com/v19.0/18131550700400866/insights?metric=saved&access_token=IGAGPBo5kzUqRBZAGZAUZAHhrRVA0dXZAWUWhIRkdpWnhJV0JHaExJQ2taRjRDN0k4WUQ4X0sx",
+        "shares": "400 Client Error: Bad Request for url: https://graph.instagram.com/v19.0/18131550700400866/insights?metric=shares&access_token=IGAGPBo5kzUqRBZAGZAUZAHhrRVA0dXZAWUWhIRkdpWnhJV0JHaExJQ2taRjRDN0k4WUQ4X0s",
+        "total_interactions": "400 Client Error: Bad Request for url: https://graph.instagram.com/v19.0/18131550700400866/insights?metric=total_interactions&access_token=IGAGPBo5kzUqRBZAGZAUZAHhrRVA0dXZAWUWhIRkdpWnhJV0JHaExJQ2taRjR",
+        "likes": "400 Client Error: Bad Request for url: https://graph.instagram.com/v19.0/18131550700400866/insights?metric=likes&access_token=IGAGPBo5kzUqRBZAGZAUZAHhrRVA0dXZAWUWhIRkdpWnhJV0JHaExJQ2taRjRDN0k4WUQ4X0sx",
+        "comments": "400 Client Error: Bad Request for url: https://graph.instagram.com/v19.0/18131550700400866/insights?metric=comments&access_token=IGAGPBo5kzUqRBZAGZAUZAHhrRVA0dXZAWUWhIRkdpWnhJV0JHaExJQ2taRjRDN0k4WUQ4X"
       }
     },
     {
@@ -7219,13 +7403,13 @@
       "slug": null,
       "insights": {},
       "unavailable": {
-        "views": "400 Client Error: Bad Request for url: https://graph.instagram.com/v19.0/17944168379825156/insights?metric=views&access_token=IGAGPBo5kzUqRBZAGJFaFM0c1drXy01QlhPSVlfeWhTakJjX0FFTFBsajI5cmdsQUN3djBiYlB",
-        "reach": "400 Client Error: Bad Request for url: https://graph.instagram.com/v19.0/17944168379825156/insights?metric=reach&access_token=IGAGPBo5kzUqRBZAGJFaFM0c1drXy01QlhPSVlfeWhTakJjX0FFTFBsajI5cmdsQUN3djBiYlB",
-        "saved": "400 Client Error: Bad Request for url: https://graph.instagram.com/v19.0/17944168379825156/insights?metric=saved&access_token=IGAGPBo5kzUqRBZAGJFaFM0c1drXy01QlhPSVlfeWhTakJjX0FFTFBsajI5cmdsQUN3djBiYlB",
-        "shares": "400 Client Error: Bad Request for url: https://graph.instagram.com/v19.0/17944168379825156/insights?metric=shares&access_token=IGAGPBo5kzUqRBZAGJFaFM0c1drXy01QlhPSVlfeWhTakJjX0FFTFBsajI5cmdsQUN3djBiYl",
-        "total_interactions": "400 Client Error: Bad Request for url: https://graph.instagram.com/v19.0/17944168379825156/insights?metric=total_interactions&access_token=IGAGPBo5kzUqRBZAGJFaFM0c1drXy01QlhPSVlfeWhTakJjX0FFTFBsajI5cm",
-        "likes": "400 Client Error: Bad Request for url: https://graph.instagram.com/v19.0/17944168379825156/insights?metric=likes&access_token=IGAGPBo5kzUqRBZAGJFaFM0c1drXy01QlhPSVlfeWhTakJjX0FFTFBsajI5cmdsQUN3djBiYlB",
-        "comments": "400 Client Error: Bad Request for url: https://graph.instagram.com/v19.0/17944168379825156/insights?metric=comments&access_token=IGAGPBo5kzUqRBZAGJFaFM0c1drXy01QlhPSVlfeWhTakJjX0FFTFBsajI5cmdsQUN3djBi"
+        "views": "400 Client Error: Bad Request for url: https://graph.instagram.com/v19.0/17944168379825156/insights?metric=views&access_token=IGAGPBo5kzUqRBZAGZAUZAHhrRVA0dXZAWUWhIRkdpWnhJV0JHaExJQ2taRjRDN0k4WUQ4X0sx",
+        "reach": "400 Client Error: Bad Request for url: https://graph.instagram.com/v19.0/17944168379825156/insights?metric=reach&access_token=IGAGPBo5kzUqRBZAGZAUZAHhrRVA0dXZAWUWhIRkdpWnhJV0JHaExJQ2taRjRDN0k4WUQ4X0sx",
+        "saved": "400 Client Error: Bad Request for url: https://graph.instagram.com/v19.0/17944168379825156/insights?metric=saved&access_token=IGAGPBo5kzUqRBZAGZAUZAHhrRVA0dXZAWUWhIRkdpWnhJV0JHaExJQ2taRjRDN0k4WUQ4X0sx",
+        "shares": "400 Client Error: Bad Request for url: https://graph.instagram.com/v19.0/17944168379825156/insights?metric=shares&access_token=IGAGPBo5kzUqRBZAGZAUZAHhrRVA0dXZAWUWhIRkdpWnhJV0JHaExJQ2taRjRDN0k4WUQ4X0s",
+        "total_interactions": "400 Client Error: Bad Request for url: https://graph.instagram.com/v19.0/17944168379825156/insights?metric=total_interactions&access_token=IGAGPBo5kzUqRBZAGZAUZAHhrRVA0dXZAWUWhIRkdpWnhJV0JHaExJQ2taRjR",
+        "likes": "400 Client Error: Bad Request for url: https://graph.instagram.com/v19.0/17944168379825156/insights?metric=likes&access_token=IGAGPBo5kzUqRBZAGZAUZAHhrRVA0dXZAWUWhIRkdpWnhJV0JHaExJQ2taRjRDN0k4WUQ4X0sx",
+        "comments": "400 Client Error: Bad Request for url: https://graph.instagram.com/v19.0/17944168379825156/insights?metric=comments&access_token=IGAGPBo5kzUqRBZAGZAUZAHhrRVA0dXZAWUWhIRkdpWnhJV0JHaExJQ2taRjRDN0k4WUQ4X"
       }
     },
     {
@@ -7240,13 +7424,13 @@
       "slug": null,
       "insights": {},
       "unavailable": {
-        "views": "400 Client Error: Bad Request for url: https://graph.instagram.com/v19.0/18445421368079319/insights?metric=views&access_token=IGAGPBo5kzUqRBZAGJFaFM0c1drXy01QlhPSVlfeWhTakJjX0FFTFBsajI5cmdsQUN3djBiYlB",
-        "reach": "400 Client Error: Bad Request for url: https://graph.instagram.com/v19.0/18445421368079319/insights?metric=reach&access_token=IGAGPBo5kzUqRBZAGJFaFM0c1drXy01QlhPSVlfeWhTakJjX0FFTFBsajI5cmdsQUN3djBiYlB",
-        "saved": "400 Client Error: Bad Request for url: https://graph.instagram.com/v19.0/18445421368079319/insights?metric=saved&access_token=IGAGPBo5kzUqRBZAGJFaFM0c1drXy01QlhPSVlfeWhTakJjX0FFTFBsajI5cmdsQUN3djBiYlB",
-        "shares": "400 Client Error: Bad Request for url: https://graph.instagram.com/v19.0/18445421368079319/insights?metric=shares&access_token=IGAGPBo5kzUqRBZAGJFaFM0c1drXy01QlhPSVlfeWhTakJjX0FFTFBsajI5cmdsQUN3djBiYl",
-        "total_interactions": "400 Client Error: Bad Request for url: https://graph.instagram.com/v19.0/18445421368079319/insights?metric=total_interactions&access_token=IGAGPBo5kzUqRBZAGJFaFM0c1drXy01QlhPSVlfeWhTakJjX0FFTFBsajI5cm",
-        "likes": "400 Client Error: Bad Request for url: https://graph.instagram.com/v19.0/18445421368079319/insights?metric=likes&access_token=IGAGPBo5kzUqRBZAGJFaFM0c1drXy01QlhPSVlfeWhTakJjX0FFTFBsajI5cmdsQUN3djBiYlB",
-        "comments": "400 Client Error: Bad Request for url: https://graph.instagram.com/v19.0/18445421368079319/insights?metric=comments&access_token=IGAGPBo5kzUqRBZAGJFaFM0c1drXy01QlhPSVlfeWhTakJjX0FFTFBsajI5cmdsQUN3djBi"
+        "views": "400 Client Error: Bad Request for url: https://graph.instagram.com/v19.0/18445421368079319/insights?metric=views&access_token=IGAGPBo5kzUqRBZAGZAUZAHhrRVA0dXZAWUWhIRkdpWnhJV0JHaExJQ2taRjRDN0k4WUQ4X0sx",
+        "reach": "400 Client Error: Bad Request for url: https://graph.instagram.com/v19.0/18445421368079319/insights?metric=reach&access_token=IGAGPBo5kzUqRBZAGZAUZAHhrRVA0dXZAWUWhIRkdpWnhJV0JHaExJQ2taRjRDN0k4WUQ4X0sx",
+        "saved": "400 Client Error: Bad Request for url: https://graph.instagram.com/v19.0/18445421368079319/insights?metric=saved&access_token=IGAGPBo5kzUqRBZAGZAUZAHhrRVA0dXZAWUWhIRkdpWnhJV0JHaExJQ2taRjRDN0k4WUQ4X0sx",
+        "shares": "400 Client Error: Bad Request for url: https://graph.instagram.com/v19.0/18445421368079319/insights?metric=shares&access_token=IGAGPBo5kzUqRBZAGZAUZAHhrRVA0dXZAWUWhIRkdpWnhJV0JHaExJQ2taRjRDN0k4WUQ4X0s",
+        "total_interactions": "400 Client Error: Bad Request for url: https://graph.instagram.com/v19.0/18445421368079319/insights?metric=total_interactions&access_token=IGAGPBo5kzUqRBZAGZAUZAHhrRVA0dXZAWUWhIRkdpWnhJV0JHaExJQ2taRjR",
+        "likes": "400 Client Error: Bad Request for url: https://graph.instagram.com/v19.0/18445421368079319/insights?metric=likes&access_token=IGAGPBo5kzUqRBZAGZAUZAHhrRVA0dXZAWUWhIRkdpWnhJV0JHaExJQ2taRjRDN0k4WUQ4X0sx",
+        "comments": "400 Client Error: Bad Request for url: https://graph.instagram.com/v19.0/18445421368079319/insights?metric=comments&access_token=IGAGPBo5kzUqRBZAGZAUZAHhrRVA0dXZAWUWhIRkdpWnhJV0JHaExJQ2taRjRDN0k4WUQ4X"
       }
     }
   ]
