@@ -7528,10 +7528,16 @@
     },
     "media_url": "https://github.com/SailingJulyTech/sailingjuly-social-poster/releases/download/04a6f626-8b5e-421c-bb1a-d2ae81ca43cd/dae23583-cb3f-4367-9575-c69adcbb5e1b.mp4",
     "media_type": "video",
-    "status": "pending",
-    "posted_at": {},
+    "status": "failed",
+    "posted_at": {
+      "instagram": "2026-12-08T00:46:47.495864+00:00"
+    },
     "facebook_story": true,
-    "instagram_story": true
+    "instagram_story": true,
+    "last_result": {
+      "facebook": false,
+      "instagram": true
+    }
   },
   {
     "id": "episode-15-57-i-m-really-struggling-to-weld",
