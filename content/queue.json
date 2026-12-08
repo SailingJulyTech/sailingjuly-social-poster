@@ -7581,10 +7581,17 @@
     },
     "media_url": "https://github.com/SailingJulyTech/sailingjuly-social-poster/releases/download/9864b398-3d4b-4b11-af16-4a6d04590265/8c495e64-4327-43a1-b2c5-79831acfb156.mp4",
     "media_type": "video",
-    "status": "pending",
-    "posted_at": {},
+    "status": "posted",
+    "posted_at": {
+      "facebook": "2026-12-08T23:29:47.105489+00:00",
+      "instagram": "2026-12-08T23:31:13.222167+00:00"
+    },
     "facebook_story": true,
-    "instagram_story": true
+    "instagram_story": true,
+    "last_result": {
+      "facebook": true,
+      "instagram": true
+    }
   },
   {
     "id": "episode-16-24-no-arch-until-i-weld-a",
@@ -7601,9 +7608,16 @@
     },
     "media_url": "https://github.com/SailingJulyTech/sailingjuly-social-poster/releases/download/021674f1-002b-444e-b29b-ba8406984d79/ed98f888-2e4f-4ccd-9a8e-28419a775475.mp4",
     "media_type": "video",
-    "status": "pending",
-    "posted_at": {},
+    "status": "posted",
+    "posted_at": {
+      "facebook": "2026-12-08T23:31:50.034560+00:00",
+      "instagram": "2026-12-08T23:32:58.845235+00:00"
+    },
     "facebook_story": true,
-    "instagram_story": true
+    "instagram_story": true,
+    "last_result": {
+      "facebook": true,
+      "instagram": true
+    }
   }
 ]
