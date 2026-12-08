@@ -7554,10 +7554,17 @@
     },
     "media_url": "https://github.com/SailingJulyTech/sailingjuly-social-poster/releases/download/c09b50b8-a85e-4101-9220-d1e29a6e048c/8da6f7d8-b8c5-4ce5-b5ba-0604b9700781.mp4",
     "media_type": "video",
-    "status": "pending",
-    "posted_at": {},
+    "status": "posted",
+    "posted_at": {
+      "facebook": "2026-12-08T11:49:46.329193+00:00",
+      "instagram": "2026-12-08T11:51:49.477667+00:00"
+    },
     "facebook_story": true,
-    "instagram_story": true
+    "instagram_story": true,
+    "last_result": {
+      "facebook": true,
+      "instagram": true
+    }
   },
   {
     "id": "ep17-day3-the-arch-16-out-of-fear-i-welded-above",
