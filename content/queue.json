@@ -7635,10 +7635,17 @@
     },
     "media_url": "https://github.com/SailingJulyTech/sailingjuly-social-poster/releases/download/13d7b01d-eb3b-404e-93dc-e446f0146939/ee31ee69-332b-4c0f-983c-92cf7e5945ee.mp4",
     "media_type": "video",
-    "status": "pending",
-    "posted_at": {},
+    "status": "posted",
+    "posted_at": {
+      "facebook": "2026-12-09T23:23:47.992250+00:00",
+      "instagram": "2026-12-09T23:25:24.458312+00:00"
+    },
     "facebook_story": true,
-    "instagram_story": true
+    "instagram_story": true,
+    "last_result": {
+      "facebook": true,
+      "instagram": true
+    }
   },
   {
     "id": "episode-12-30-my-sailboat-s-arch-was-only",
@@ -7655,10 +7662,17 @@
     },
     "media_url": "https://github.com/SailingJulyTech/sailingjuly-social-poster/releases/download/33c31248-4b6b-403e-87ab-42b2a2e70026/8f28e9bf-b518-40bd-874d-e591abd2e712.mp4",
     "media_type": "video",
-    "status": "pending",
-    "posted_at": {},
+    "status": "posted",
+    "posted_at": {
+      "facebook": "2026-12-09T23:27:36.125676+00:00",
+      "instagram": "2026-12-09T23:28:43.937965+00:00"
+    },
     "facebook_story": true,
-    "instagram_story": true
+    "instagram_story": true,
+    "last_result": {
+      "facebook": true,
+      "instagram": true
+    }
   },
   {
     "id": "episode-13-6-the-arch-might-wait-until-september",
@@ -7675,9 +7689,16 @@
     },
     "media_url": "https://github.com/SailingJulyTech/sailingjuly-social-poster/releases/download/92004ab4-45cb-48f6-b472-0c5cd06a68b3/7d5ee2a7-ab93-451d-ad9d-54e5b15a1601.mp4",
     "media_type": "video",
-    "status": "pending",
-    "posted_at": {},
+    "status": "posted",
+    "posted_at": {
+      "facebook": "2026-12-09T23:25:52.859091+00:00",
+      "instagram": "2026-12-09T23:27:00.097784+00:00"
+    },
     "facebook_story": true,
-    "instagram_story": true
+    "instagram_story": true,
+    "last_result": {
+      "facebook": true,
+      "instagram": true
+    }
   }
 ]
