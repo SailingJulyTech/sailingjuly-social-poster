@@ -7659,5 +7659,25 @@
     "posted_at": {},
     "facebook_story": true,
     "instagram_story": true
+  },
+  {
+    "id": "episode-13-6-the-arch-might-wait-until-september",
+    "scheduled_for": "2026-12-09T22:30:00Z",
+    "platforms": [
+      "facebook",
+      "instagram",
+      "tiktok"
+    ],
+    "caption": "No argon in the shop yet, so welding the arch might have to wait until September. Rebuilding a Pearson 34 named July to sail and dive on a budget. Full episode on SailingJuly.",
+    "captions": {
+      "instagram": "No argon in the shop yet, so welding the arch might have to wait until September. Rebuilding a Pearson 34 named July to sail and dive on a budget. Full episode on SailingJuly. #sailing #boatlife",
+      "tiktok": "No argon in the shop yet, so welding the arch might have to wait until September. Rebuilding a Pearson 34 named July to sail and dive on a budget. Full episode on SailingJuly. #sailing #welding"
+    },
+    "media_url": "https://github.com/SailingJulyTech/sailingjuly-social-poster/releases/download/92004ab4-45cb-48f6-b472-0c5cd06a68b3/7d5ee2a7-ab93-451d-ad9d-54e5b15a1601.mp4",
+    "media_type": "video",
+    "status": "pending",
+    "posted_at": {},
+    "facebook_story": true,
+    "instagram_story": true
   }
 ]
