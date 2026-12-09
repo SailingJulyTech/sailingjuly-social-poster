@@ -7619,5 +7619,25 @@
       "facebook": true,
       "instagram": true
     }
+  },
+  {
+    "id": "ep18-the-bend-10-the-master-welder-doubted-my-arch",
+    "scheduled_for": "2026-12-09T22:00:00Z",
+    "platforms": [
+      "facebook",
+      "instagram",
+      "tiktok"
+    ],
+    "caption": "I showed the master welder my plan for the arch. His first words: good luck. Rebuilding a Pearson 34 named July to sail and dive on a budget. Full episode on SailingJuly.",
+    "captions": {
+      "instagram": "I showed the master welder my plan for the arch. His first words: good luck. Rebuilding a Pearson 34 named July to sail and dive on a budget. Full episode on SailingJuly. #sailing #boatlife",
+      "tiktok": "I showed the master welder my plan for the arch. His first words: good luck. Rebuilding a Pearson 34 named July to sail and dive on a budget. Full episode on SailingJuly. #sailing #welding"
+    },
+    "media_url": "https://github.com/SailingJulyTech/sailingjuly-social-poster/releases/download/13d7b01d-eb3b-404e-93dc-e446f0146939/ee31ee69-332b-4c0f-983c-92cf7e5945ee.mp4",
+    "media_type": "video",
+    "status": "pending",
+    "posted_at": {},
+    "facebook_story": true,
+    "instagram_story": true
   }
 ]
