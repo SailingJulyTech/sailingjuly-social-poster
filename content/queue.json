@@ -7720,5 +7720,25 @@
     "posted_at": {},
     "facebook_story": true,
     "instagram_story": true
+  },
+  {
+    "id": "ep18-the-bend-11-got-the-pipe-for-my-sailboat",
+    "scheduled_for": "2026-12-10T22:00:00Z",
+    "platforms": [
+      "facebook",
+      "instagram",
+      "tiktok"
+    ],
+    "caption": "I finally got the pipe for July's new arch and assembled the whole team to bend it. Rebuilding a Pearson 34 named July to sail and dive on a budget. Full episode on SailingJuly.",
+    "captions": {
+      "instagram": "I finally got the pipe for July's new arch and assembled the whole team to bend it. Rebuilding a Pearson 34 named July to sail and dive on a budget. Full episode on SailingJuly. #sailing #boatlife",
+      "tiktok": "I finally got the pipe for July's new arch and assembled the whole team to bend it. Rebuilding a Pearson 34 named July to sail and dive on a budget. Full episode on SailingJuly. #sailing #welding"
+    },
+    "media_url": "https://github.com/SailingJulyTech/sailingjuly-social-poster/releases/download/7293a34e-c4ef-4bcb-ba8e-dc4bb41d1d36/588a4b1c-c447-4c3b-aafe-3c3784c7f611.mp4",
+    "media_type": "video",
+    "status": "pending",
+    "posted_at": {},
+    "facebook_story": true,
+    "instagram_story": true
   }
 ]
