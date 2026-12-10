@@ -7700,5 +7700,25 @@
       "facebook": true,
       "instagram": true
     }
+  },
+  {
+    "id": "episode-13-7-watch-him-weld-then-it-s",
+    "scheduled_for": "2026-12-10T22:30:00Z",
+    "platforms": [
+      "facebook",
+      "instagram",
+      "tiktok"
+    ],
+    "caption": "I was about to watch a pro weld, then step up and try it myself, and I was nervous. Rebuilding a Pearson 34 named July to sail and dive on a budget. Full episode on SailingJuly.",
+    "captions": {
+      "instagram": "I was about to watch a pro weld, then step up and try it myself, and I was nervous. Rebuilding a Pearson 34 named July to sail and dive on a budget. Full episode on SailingJuly. #sailing #boatlife",
+      "tiktok": "I was about to watch a pro weld, then step up and try it myself, and I was nervous. Rebuilding a Pearson 34 named July to sail and dive on a budget. Full episode on SailingJuly. #sailing #welding"
+    },
+    "media_url": "https://github.com/SailingJulyTech/sailingjuly-social-poster/releases/download/172079e6-956b-447d-b588-808bdf4337db/84d68254-f2a4-4672-8f72-0a9a76f88c3d.mp4",
+    "media_type": "video",
+    "status": "pending",
+    "posted_at": {},
+    "facebook_story": true,
+    "instagram_story": true
   }
 ]
