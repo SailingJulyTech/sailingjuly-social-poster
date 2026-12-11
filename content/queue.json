@@ -7716,10 +7716,17 @@
     },
     "media_url": "https://github.com/SailingJulyTech/sailingjuly-social-poster/releases/download/172079e6-956b-447d-b588-808bdf4337db/84d68254-f2a4-4672-8f72-0a9a76f88c3d.mp4",
     "media_type": "video",
-    "status": "pending",
-    "posted_at": {},
+    "status": "posted",
+    "posted_at": {
+      "facebook": "2026-12-11T21:54:28.739026+00:00",
+      "instagram": "2026-12-11T21:55:35.263366+00:00"
+    },
     "facebook_story": true,
-    "instagram_story": true
+    "instagram_story": true,
+    "last_result": {
+      "facebook": true,
+      "instagram": true
+    }
   },
   {
     "id": "ep18-the-bend-11-got-the-pipe-for-my-sailboat",
