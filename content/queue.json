@@ -7746,5 +7746,25 @@
       "facebook": false,
       "instagram": true
     }
+  },
+  {
+    "id": "episode-12-31-the-arch-comes-off-my-sailboat",
+    "scheduled_for": "2026-12-11T22:30:00Z",
+    "platforms": [
+      "facebook",
+      "instagram",
+      "tiktok"
+    ],
+    "caption": "Lowering the old arch off the back of July, one line and one slow step at a time. Rebuilding a Pearson 34 named July. Full episode on SailingJuly.",
+    "captions": {
+      "instagram": "Lowering the old arch off the back of July, one line and one slow step at a time.\n\nRebuilding a Pearson 34 named July to sail and dive on a budget. Full episode on SailingJuly.\n#sailing #welding #boatlife #diy",
+      "tiktok": "Lowering the old arch off the back of July, one line and one slow step at a time. #sailing #welding #boatrebuild"
+    },
+    "media_url": "https://github.com/SailingJulyTech/sailingjuly-social-poster/releases/download/730e20bc-7750-4bfe-8153-01b1322915df/a3c24895-8afd-4d6d-9b1a-ab0fabb50e1b.mp4",
+    "media_type": "video",
+    "status": "pending",
+    "posted_at": {},
+    "facebook_story": true,
+    "instagram_story": true
   }
 ]
