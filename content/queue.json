@@ -7766,5 +7766,25 @@
     "posted_at": {},
     "facebook_story": true,
     "instagram_story": true
+  },
+  {
+    "id": "ep17-day3-the-arch-17-charlie-says-my-arch-weld-isn",
+    "scheduled_for": "2026-12-11T22:00:00Z",
+    "platforms": [
+      "facebook",
+      "instagram",
+      "tiktok"
+    ],
+    "caption": "I thought my weld on the arch was connected. Charlie took one look and said it wasn't. Rebuilding a Pearson 34 named July. Full episode on SailingJuly.",
+    "captions": {
+      "instagram": "I thought my weld on the arch was connected. Charlie took one look and said it wasn't.\n\nRebuilding a Pearson 34 named July to sail and dive on a budget. Full episode on SailingJuly.\n#sailing #welding #boatlife #diy",
+      "tiktok": "I thought my weld on the arch was connected. Charlie took one look and said it wasn't. #sailing #welding #boatrebuild"
+    },
+    "media_url": "https://github.com/SailingJulyTech/sailingjuly-social-poster/releases/download/e4c267fd-7d77-433b-9a7b-9bcb87b1ef32/0df5f83e-0bda-4c56-a9c9-fbcec263f9e1.mp4",
+    "media_type": "video",
+    "status": "pending",
+    "posted_at": {},
+    "facebook_story": true,
+    "instagram_story": true
   }
 ]
