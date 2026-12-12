@@ -7793,5 +7793,25 @@
     "posted_at": {},
     "facebook_story": true,
     "instagram_story": true
+  },
+  {
+    "id": "episode-15-58-first-weld-was-a-glob-this",
+    "scheduled_for": "2026-12-12T22:00:00Z",
+    "platforms": [
+      "facebook",
+      "instagram",
+      "tiktok"
+    ],
+    "caption": "My welding teacher called my first bead a glob. The second one? \"You're getting somewhere.\"\n\nRebuilding a Pearson 34 named July to sail and dive on a budget. Full episode on SailingJuly.",
+    "captions": {
+      "instagram": "My welding teacher called my first bead a glob. The second one? \"You're getting somewhere.\"\n\nRebuilding a Pearson 34 named July to sail and dive on a budget. Full episode on SailingJuly.\n\n#welding #sailboat #boatlife #boatrebuild #learningtoweld",
+      "tiktok": "My welding teacher called my first bead a glob. The second one? \"You're getting somewhere.\" #welding #sailboat #boatrebuild #learningtoweld"
+    },
+    "media_url": "https://github.com/SailingJulyTech/sailingjuly-social-poster/releases/download/41da89cf-c62c-4fea-a7b4-7a7add2a8735/d8332918-fb7e-4df2-8991-98a0c8205870.mp4",
+    "media_type": "video",
+    "status": "pending",
+    "posted_at": {},
+    "facebook_story": true,
+    "instagram_story": true
   }
 ]
