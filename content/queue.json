@@ -7769,10 +7769,17 @@
     },
     "media_url": "https://github.com/SailingJulyTech/sailingjuly-social-poster/releases/download/730e20bc-7750-4bfe-8153-01b1322915df/a3c24895-8afd-4d6d-9b1a-ab0fabb50e1b.mp4",
     "media_type": "video",
-    "status": "pending",
-    "posted_at": {},
+    "status": "posted",
+    "posted_at": {
+      "facebook": "2026-12-12T11:52:32.421687+00:00",
+      "instagram": "2026-12-12T11:53:58.037302+00:00"
+    },
     "facebook_story": true,
-    "instagram_story": true
+    "instagram_story": true,
+    "last_result": {
+      "facebook": true,
+      "instagram": true
+    }
   },
   {
     "id": "ep17-day3-the-arch-17-charlie-says-my-arch-weld-isn",
@@ -7789,10 +7796,17 @@
     },
     "media_url": "https://github.com/SailingJulyTech/sailingjuly-social-poster/releases/download/e4c267fd-7d77-433b-9a7b-9bcb87b1ef32/0df5f83e-0bda-4c56-a9c9-fbcec263f9e1.mp4",
     "media_type": "video",
-    "status": "pending",
-    "posted_at": {},
+    "status": "posted",
+    "posted_at": {
+      "facebook": "2026-12-12T11:50:27.083900+00:00",
+      "instagram": "2026-12-12T11:51:37.510484+00:00"
+    },
     "facebook_story": true,
-    "instagram_story": true
+    "instagram_story": true,
+    "last_result": {
+      "facebook": true,
+      "instagram": true
+    }
   },
   {
     "id": "episode-15-58-first-weld-was-a-glob-this",
