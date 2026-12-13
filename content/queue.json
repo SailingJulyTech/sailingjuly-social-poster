@@ -7854,5 +7854,25 @@
     "posted_at": {},
     "facebook_story": true,
     "instagram_story": true
+  },
+  {
+    "id": "episode-12-32-moment-of-truth-does-july-s",
+    "scheduled_for": "2026-12-13T22:00:00Z",
+    "platforms": [
+      "facebook",
+      "instagram",
+      "tiktok"
+    ],
+    "caption": "The moment of truth on July's old engine: it comes right over.\n\nRebuilding a Pearson 34 named July to sail and dive on a budget. Full episode on SailingJuly.",
+    "captions": {
+      "instagram": "The moment of truth on July's old engine: it comes right over.\n\nRebuilding a Pearson 34 named July to sail and dive on a budget. Full episode on SailingJuly.\n\n#sailboat #boatlife #boatrebuild #marineengine #sailing",
+      "tiktok": "The moment of truth on July's old engine: it comes right over. #sailboat #boatrebuild #boatlife"
+    },
+    "media_url": "https://github.com/SailingJulyTech/sailingjuly-social-poster/releases/download/fa2194c7-dfa0-4e6f-965e-548c22269819/4aaed8c5-4701-4967-ae99-20e8d87f0caf.mp4",
+    "media_type": "video",
+    "status": "pending",
+    "posted_at": {},
+    "facebook_story": true,
+    "instagram_story": true
   }
 ]
