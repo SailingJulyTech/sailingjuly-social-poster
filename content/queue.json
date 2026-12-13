@@ -7834,5 +7834,25 @@
       "facebook": true,
       "instagram": true
     }
+  },
+  {
+    "id": "episode-15-59-filling-the-craters-i-blew-in",
+    "scheduled_for": "2026-12-13T22:30:00Z",
+    "platforms": [
+      "facebook",
+      "instagram",
+      "tiktok"
+    ],
+    "caption": "I blew big craters in my practice plate. Now I'm welding them shut, one bead at a time.\n\nRebuilding a Pearson 34 named July to sail and dive on a budget. Full episode on SailingJuly.",
+    "captions": {
+      "instagram": "I blew big craters in my practice plate. Now I'm welding them shut, one bead at a time.\n\nRebuilding a Pearson 34 named July to sail and dive on a budget. Full episode on SailingJuly.\n\n#welding #tigwelding #learningtoweld #sailboat #boatrebuild",
+      "tiktok": "I blew big craters in my practice plate. Now I'm welding them shut, one bead at a time. #welding #learningtoweld #boatrebuild"
+    },
+    "media_url": "https://github.com/SailingJulyTech/sailingjuly-social-poster/releases/download/4ed7387a-aef9-43a2-982e-a75b4d9525ca/76871581-7c09-4832-bdcf-e94f776a40ea.mp4",
+    "media_type": "video",
+    "status": "pending",
+    "posted_at": {},
+    "facebook_story": true,
+    "instagram_story": true
   }
 ]
