@@ -7850,10 +7850,17 @@
     },
     "media_url": "https://github.com/SailingJulyTech/sailingjuly-social-poster/releases/download/4ed7387a-aef9-43a2-982e-a75b4d9525ca/76871581-7c09-4832-bdcf-e94f776a40ea.mp4",
     "media_type": "video",
-    "status": "pending",
-    "posted_at": {},
+    "status": "posted",
+    "posted_at": {
+      "facebook": "2026-12-14T08:47:23.129834+00:00",
+      "instagram": "2026-12-14T08:49:17.984371+00:00"
+    },
     "facebook_story": true,
-    "instagram_story": true
+    "instagram_story": true,
+    "last_result": {
+      "facebook": true,
+      "instagram": true
+    }
   },
   {
     "id": "episode-12-32-moment-of-truth-does-july-s",
@@ -7870,9 +7877,16 @@
     },
     "media_url": "https://github.com/SailingJulyTech/sailingjuly-social-poster/releases/download/fa2194c7-dfa0-4e6f-965e-548c22269819/4aaed8c5-4701-4967-ae99-20e8d87f0caf.mp4",
     "media_type": "video",
-    "status": "pending",
-    "posted_at": {},
+    "status": "posted",
+    "posted_at": {
+      "facebook": "2026-12-14T08:45:14.933709+00:00",
+      "instagram": "2026-12-14T08:46:46.058747+00:00"
+    },
     "facebook_story": true,
-    "instagram_story": true
+    "instagram_story": true,
+    "last_result": {
+      "facebook": true,
+      "instagram": true
+    }
   }
 ]
