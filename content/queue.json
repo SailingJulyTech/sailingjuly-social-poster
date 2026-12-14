@@ -7888,5 +7888,25 @@
       "facebook": true,
       "instagram": true
     }
+  },
+  {
+    "id": "episode-12-33-carrying-the-arch-down-the-dock",
+    "scheduled_for": "2026-12-14T22:00:00Z",
+    "platforms": [
+      "facebook",
+      "instagram",
+      "tiktok"
+    ],
+    "caption": "Walking July's arch down the dock with Mark, one riddle away from falling in.\nRebuilding a Pearson 34 named July to sail and dive on a budget. Full episode on SailingJuly.",
+    "captions": {
+      "instagram": "Walking July's arch down the dock with Mark, one riddle away from falling in.\nRebuilding a Pearson 34 named July to sail and dive on a budget. Full episode on SailingJuly.\n#sailboat #boatrestoration #sailinglife #boatlife",
+      "tiktok": "Walking July's arch down the dock with Mark, one riddle away from falling in. #sailboat #boatrestoration #boatlife"
+    },
+    "media_url": "https://github.com/SailingJulyTech/sailingjuly-social-poster/releases/download/2c59f468-874a-49f5-b3d4-ffd2ca1898e9/ba53abe4-2dea-482a-82c9-fb689a4b1588.mp4",
+    "media_type": "video",
+    "status": "pending",
+    "posted_at": {},
+    "facebook_story": true,
+    "instagram_story": true
   }
 ]
