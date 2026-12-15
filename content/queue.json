@@ -7915,5 +7915,25 @@
       "facebook": true,
       "instagram": true
     }
+  },
+  {
+    "id": "episode-12-34-lowering-july-s-solar-arch-off",
+    "scheduled_for": "2026-12-15T22:00:00Z",
+    "platforms": [
+      "facebook",
+      "instagram",
+      "tiktok"
+    ],
+    "caption": "Swinging July's solar arch off the stern and down to the dock without dropping it.\n\nRebuilding a Pearson 34 named July to sail and dive on a budget. Full episode on SailingJuly.",
+    "captions": {
+      "instagram": "Swinging July's solar arch off the stern and down to the dock without dropping it.\n\nRebuilding a Pearson 34 named July to sail and dive on a budget. Full episode on SailingJuly.\n\n#sailboat #boatrestoration #sailinglife #boatlife",
+      "tiktok": "Swinging July's solar arch off the stern and down to the dock without dropping it. #sailboat #boatrestoration #boatlife"
+    },
+    "media_url": "https://github.com/SailingJulyTech/sailingjuly-social-poster/releases/download/e0cab378-7b0d-4a80-851c-35b9691149a8/13bee39d-2a21-49dd-8a6a-d59bb3897157.mp4",
+    "media_type": "video",
+    "status": "pending",
+    "posted_at": {},
+    "facebook_story": true,
+    "instagram_story": true
   }
 ]
