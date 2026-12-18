@@ -7965,5 +7965,25 @@
       "facebook": true,
       "instagram": true
     }
+  },
+  {
+    "id": "episode-12-35-the-solar-arch-is-finally-off",
+    "scheduled_for": "2026-12-18T22:00:00Z",
+    "platforms": [
+      "facebook",
+      "instagram",
+      "tiktok"
+    ],
+    "caption": "The solar arch is off July and standing on the dock, one rope at a time. Next it has to go down the dock and onto the truck so the feet can get welded. Full episode on SailingJuly.",
+    "captions": {
+      "instagram": "The solar arch is finally off July and standing on the dock. Next stop: the truck, then the welder. Full episode on SailingJuly.\n#sailboat #boatrestoration #sailinglife #boatlife #diy",
+      "tiktok": "The solar arch is finally off my sailboat. Next it goes to the welder #sailboat #boatrestoration #sailinglife #diy"
+    },
+    "media_url": "https://github.com/SailingJulyTech/sailingjuly-social-poster/releases/download/ea0216e0-9b7d-4206-8a09-ccb929833ad0/f55e54d5-63a6-4163-8d47-9c698fa6dfd2.mp4",
+    "media_type": "video",
+    "status": "pending",
+    "posted_at": {},
+    "facebook_story": true,
+    "instagram_story": true
   }
 ]
