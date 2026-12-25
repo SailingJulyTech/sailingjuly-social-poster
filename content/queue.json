@@ -8032,5 +8032,25 @@
     "posted_at": {},
     "facebook_story": true,
     "instagram_story": true
+  },
+  {
+    "id": "episode-19-1-why-i-won-t-burn-bridges",
+    "scheduled_for": "2026-12-25T23:00:00Z",
+    "platforms": [
+      "facebook",
+      "instagram",
+      "tiktok"
+    ],
+    "caption": "The marina world is small, so I won't burn bridges with the marina manager. I believe I can reason with him. Full episode on SailingJuly.",
+    "captions": {
+      "instagram": "The marina world is small, so I won't burn bridges with the marina manager. I believe I can reason with him. Full episode on SailingJuly.\n#sailboat #boatrestoration #sailinglife #boatlife #diy",
+      "tiktok": "The marina world is small, so I won't burn bridges with the marina manager. I believe I can reason with him. #sailboat #boatlife #diy"
+    },
+    "media_url": "https://github.com/SailingJulyTech/sailingjuly-social-poster/releases/download/61b4a5aa-b7e6-4f53-a4b6-0af3ae2b3096/db106cba-3934-4750-aac9-c29199208c48.mp4",
+    "media_type": "video",
+    "status": "pending",
+    "posted_at": {},
+    "facebook_story": true,
+    "instagram_story": true
   }
 ]
