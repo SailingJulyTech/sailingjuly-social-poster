@@ -8012,5 +8012,25 @@
     "posted_at": {},
     "facebook_story": true,
     "instagram_story": true
+  },
+  {
+    "id": "episode-21-two-bends-1-my-bend-came-out-1-5",
+    "scheduled_for": "2026-12-25T22:00:00Z",
+    "platforms": [
+      "facebook",
+      "instagram",
+      "tiktok"
+    ],
+    "caption": "The bend was supposed to be 18 inches. It came out 16 and a half, but the pipe has no kink and no dimples. Full episode on SailingJuly.",
+    "captions": {
+      "instagram": "The bend was supposed to be 18 inches. It came out 16 and a half, but the pipe has no kink and no dimples. Full episode on SailingJuly.\n#sailboat #boatrestoration #sailinglife #boatlife #diy",
+      "tiktok": "The bend was supposed to be 18 inches. It came out 16 and a half, but the pipe has no kink and no dimples. #sailboat #boatlife #diy"
+    },
+    "media_url": "https://github.com/SailingJulyTech/sailingjuly-social-poster/releases/download/9c6f5fc6-0b8d-4a0a-82c2-39cef7b00426/ae2f6360-6f21-4317-be66-a8a7739a2e38.mp4",
+    "media_type": "video",
+    "status": "pending",
+    "posted_at": {},
+    "facebook_story": true,
+    "instagram_story": true
   }
 ]
