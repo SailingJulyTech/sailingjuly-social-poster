@@ -7992,5 +7992,25 @@
       "facebook": true,
       "instagram": true
     }
+  },
+  {
+    "id": "episode-20-1-engine-wouldn-t-start-so-i",
+    "scheduled_for": "2026-12-25T22:30:00Z",
+    "platforms": [
+      "facebook",
+      "instagram",
+      "tiktok"
+    ],
+    "caption": "I tried to start my engine to leave the marina and it wouldn't start, so I tore out the whole cabinet to reach the alternator. Full episode on SailingJuly.",
+    "captions": {
+      "instagram": "I tried to start my engine to leave the marina and it wouldn't start, so I tore out the whole cabinet to reach the alternator. Full episode on SailingJuly.\n#sailboat #boatrestoration #sailinglife #boatlife #diy",
+      "tiktok": "I tried to start my engine to leave the marina and it wouldn't start, so I tore out the whole cabinet to reach the alternator. #sailboat #boatlife #diy"
+    },
+    "media_url": "https://github.com/SailingJulyTech/sailingjuly-social-poster/releases/download/19977244-6d38-4a3f-a8da-51f866cff3c5/983cbdef-9e1c-47fb-9115-e6a39bcbb34c.mp4",
+    "media_type": "video",
+    "status": "pending",
+    "posted_at": {},
+    "facebook_story": true,
+    "instagram_story": true
   }
 ]
