@@ -8072,5 +8072,25 @@
       "facebook": false,
       "instagram": true
     }
+  },
+  {
+    "id": "episode-21-two-bends-2-my-arch-supports-need-an-s",
+    "scheduled_for": "2026-12-26T22:00:00Z",
+    "platforms": [
+      "facebook",
+      "instagram",
+      "tiktok"
+    ],
+    "caption": "Two bends on one piece of scrap, facing opposite directions: the S shape my solar arch supports need. Full episode on SailingJuly.",
+    "captions": {
+      "instagram": "Two bends on one piece of scrap, facing opposite directions: the S shape my solar arch supports need. Full episode on SailingJuly.\n#sailboat #boatrestoration #sailinglife #boatlife #diy",
+      "tiktok": "Two bends on one piece of scrap, facing opposite directions: the S shape my solar arch supports need. #sailboat #boatlife #diy"
+    },
+    "media_url": "https://github.com/SailingJulyTech/sailingjuly-social-poster/releases/download/0918b49f-f317-48cd-bb0c-10fcf18aa958/7f07988c-fc9e-4212-ad18-c5c3da6f77a7.mp4",
+    "media_type": "video",
+    "status": "pending",
+    "posted_at": {},
+    "facebook_story": true,
+    "instagram_story": true
   }
 ]
