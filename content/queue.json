@@ -8008,10 +8008,17 @@
     },
     "media_url": "https://github.com/SailingJulyTech/sailingjuly-social-poster/releases/download/19977244-6d38-4a3f-a8da-51f866cff3c5/983cbdef-9e1c-47fb-9115-e6a39bcbb34c.mp4",
     "media_type": "video",
-    "status": "pending",
-    "posted_at": {},
+    "status": "posted",
+    "posted_at": {
+      "facebook": "2026-12-26T01:48:54.326325+00:00",
+      "instagram": "2026-12-26T01:50:53.967417+00:00"
+    },
     "facebook_story": true,
-    "instagram_story": true
+    "instagram_story": true,
+    "last_result": {
+      "facebook": true,
+      "instagram": true
+    }
   },
   {
     "id": "episode-21-two-bends-1-my-bend-came-out-1-5",
@@ -8028,10 +8035,17 @@
     },
     "media_url": "https://github.com/SailingJulyTech/sailingjuly-social-poster/releases/download/9c6f5fc6-0b8d-4a0a-82c2-39cef7b00426/ae2f6360-6f21-4317-be66-a8a7739a2e38.mp4",
     "media_type": "video",
-    "status": "pending",
-    "posted_at": {},
+    "status": "posted",
+    "posted_at": {
+      "facebook": "2026-12-26T01:46:04.186121+00:00",
+      "instagram": "2026-12-26T01:48:10.620647+00:00"
+    },
     "facebook_story": true,
-    "instagram_story": true
+    "instagram_story": true,
+    "last_result": {
+      "facebook": true,
+      "instagram": true
+    }
   },
   {
     "id": "episode-19-1-why-i-won-t-burn-bridges",
@@ -8048,9 +8062,15 @@
     },
     "media_url": "https://github.com/SailingJulyTech/sailingjuly-social-poster/releases/download/61b4a5aa-b7e6-4f53-a4b6-0af3ae2b3096/db106cba-3934-4750-aac9-c29199208c48.mp4",
     "media_type": "video",
-    "status": "pending",
-    "posted_at": {},
+    "status": "failed",
+    "posted_at": {
+      "instagram": "2026-12-26T01:53:07.338901+00:00"
+    },
     "facebook_story": true,
-    "instagram_story": true
+    "instagram_story": true,
+    "last_result": {
+      "facebook": false,
+      "instagram": true
+    }
   }
 ]
