@@ -8099,5 +8099,25 @@
       "facebook": true,
       "instagram": true
     }
+  },
+  {
+    "id": "episode-19-2-bilge-pump-works-but-the-float",
+    "scheduled_for": "2026-12-27T22:00:00Z",
+    "platforms": [
+      "facebook",
+      "instagram",
+      "tiktok"
+    ],
+    "caption": "We got the bilge pump on Charlie's boat working, but the float switch still won't turn it on, and we ran out of daylight. Full episode on SailingJuly.",
+    "captions": {
+      "instagram": "We got the bilge pump on Charlie's boat working, but the float switch still won't turn it on, and we ran out of daylight. Full episode on SailingJuly.\n#sailboat #boatrestoration #sailinglife #boatlife #diy",
+      "tiktok": "We got the bilge pump on Charlie's boat working, but the float switch still won't turn it on, and we ran out of daylight. #sailboat #boatlife #diy"
+    },
+    "media_url": "https://github.com/SailingJulyTech/sailingjuly-social-poster/releases/download/4389e0c6-05e3-4892-b34f-fb470f8a762a/c2a431c7-31c4-432d-b9bd-e29ecaa2b8bd.mp4",
+    "media_type": "video",
+    "status": "pending",
+    "posted_at": {},
+    "facebook_story": true,
+    "instagram_story": true
   }
 ]
