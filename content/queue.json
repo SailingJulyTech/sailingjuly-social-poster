@@ -8126,5 +8126,25 @@
       "facebook": true,
       "instagram": true
     }
+  },
+  {
+    "id": "ep17-day3-the-arch-19-this-arch-weld-might-not-hold",
+    "scheduled_for": "2026-12-28T22:00:00Z",
+    "platforms": [
+      "facebook",
+      "instagram",
+      "tiktok"
+    ],
+    "caption": "Nobody was sure this weld on July's new arch would hold, so we stood the arch up to find out. Full episode on SailingJuly.",
+    "captions": {
+      "instagram": "Nobody was sure this weld on July's new arch would hold, so we stood the arch up to find out. Full episode on SailingJuly.\n#sailboat #welding #boatrestoration #boatlife #diy",
+      "tiktok": "Nobody was sure this weld on July's new arch would hold, so we stood the arch up to find out. #sailboat #welding #diy"
+    },
+    "media_url": "https://github.com/SailingJulyTech/sailingjuly-social-poster/releases/download/e59c7c2a-14a2-4164-a022-03da0936bc5e/18e3f175-2103-41bc-b0c8-7732ae7d734b.mp4",
+    "media_type": "video",
+    "status": "pending",
+    "posted_at": {},
+    "facebook_story": true,
+    "instagram_story": true
   }
 ]
