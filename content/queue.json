@@ -8173,5 +8173,25 @@
     "posted_at": {},
     "facebook_story": true,
     "instagram_story": true
+  },
+  {
+    "id": "episode-19-3-failing-first-is-how-this-boat",
+    "scheduled_for": "2026-12-29T22:30:00Z",
+    "platforms": [
+      "facebook",
+      "instagram",
+      "tiktok"
+    ],
+    "caption": "Every job on this boat started with me not knowing how. You only fail when you quit. Full episode on SailingJuly.",
+    "captions": {
+      "instagram": "Every job on this boat started with me not knowing how. You only fail when you quit. Full episode on SailingJuly.\n#sailboat #boatrestoration #boatlife #motivation #diy",
+      "tiktok": "Every job on this boat started with me not knowing how. You only fail when you quit. #sailboat #boatlife #motivation"
+    },
+    "media_url": "https://github.com/SailingJulyTech/sailingjuly-social-poster/releases/download/91dda9d5-32eb-4ed5-814a-f9ef50aef4ac/bcd39b9c-e22e-4d74-8ae1-16b3f548c3e9.mp4",
+    "media_type": "video",
+    "status": "pending",
+    "posted_at": {},
+    "facebook_story": true,
+    "instagram_story": true
   }
 ]
