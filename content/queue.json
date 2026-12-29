@@ -8193,5 +8193,25 @@
     "posted_at": {},
     "facebook_story": true,
     "instagram_story": true
+  },
+  {
+    "id": "episode-12-36-lifting-the-solar-arch-off-my",
+    "scheduled_for": "2026-12-29T23:00:00Z",
+    "platforms": [
+      "facebook",
+      "instagram",
+      "tiktok"
+    ],
+    "caption": "The solar arch comes off July on a crane so we can rebuild it. Full episode on SailingJuly.",
+    "captions": {
+      "instagram": "The solar arch comes off July on a crane so we can rebuild it. Full episode on SailingJuly.\n#sailboat #boatrestoration #boatlife #solar #diy",
+      "tiktok": "The solar arch comes off July on a crane so we can rebuild it. #sailboat #boatlife #diy"
+    },
+    "media_url": "https://github.com/SailingJulyTech/sailingjuly-social-poster/releases/download/71e30f79-9976-4baf-b956-2513a67d263d/2f8dd1be-e3ba-4529-bf28-4cb9b93843f2.mp4",
+    "media_type": "video",
+    "status": "pending",
+    "posted_at": {},
+    "facebook_story": true,
+    "instagram_story": true
   }
 ]
