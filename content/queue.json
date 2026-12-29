@@ -8153,5 +8153,25 @@
       "facebook": true,
       "instagram": true
     }
+  },
+  {
+    "id": "episode-15-60-too-slow-with-the-torch-it",
+    "scheduled_for": "2026-12-29T22:00:00Z",
+    "platforms": [
+      "facebook",
+      "instagram",
+      "tiktok"
+    ],
+    "caption": "I moved the torch too slow on thin metal and burned a hole right through my practice weld. Full episode on SailingJuly.",
+    "captions": {
+      "instagram": "I moved the torch too slow on thin metal and burned a hole right through my practice weld. Full episode on SailingJuly.\n#welding #tigwelding #sailboat #boatlife #diy",
+      "tiktok": "I moved the torch too slow on thin metal and burned a hole right through my practice weld. #welding #sailboat #diy"
+    },
+    "media_url": "https://github.com/SailingJulyTech/sailingjuly-social-poster/releases/download/53d9dc7a-8947-4bcf-a8ab-94bfeaa33c6b/6eea674a-7f4e-4426-ab29-e83fb29bcad6.mp4",
+    "media_type": "video",
+    "status": "pending",
+    "posted_at": {},
+    "facebook_story": true,
+    "instagram_story": true
   }
 ]
