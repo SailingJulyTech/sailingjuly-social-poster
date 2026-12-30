@@ -8169,10 +8169,17 @@
     },
     "media_url": "https://github.com/SailingJulyTech/sailingjuly-social-poster/releases/download/53d9dc7a-8947-4bcf-a8ab-94bfeaa33c6b/6eea674a-7f4e-4426-ab29-e83fb29bcad6.mp4",
     "media_type": "video",
-    "status": "pending",
-    "posted_at": {},
+    "status": "posted",
+    "posted_at": {
+      "facebook": "2026-12-30T01:35:13.107745+00:00",
+      "instagram": "2026-12-30T01:37:06.248499+00:00"
+    },
     "facebook_story": true,
-    "instagram_story": true
+    "instagram_story": true,
+    "last_result": {
+      "facebook": true,
+      "instagram": true
+    }
   },
   {
     "id": "episode-19-3-failing-first-is-how-this-boat",
@@ -8189,10 +8196,17 @@
     },
     "media_url": "https://github.com/SailingJulyTech/sailingjuly-social-poster/releases/download/91dda9d5-32eb-4ed5-814a-f9ef50aef4ac/bcd39b9c-e22e-4d74-8ae1-16b3f548c3e9.mp4",
     "media_type": "video",
-    "status": "pending",
-    "posted_at": {},
+    "status": "posted",
+    "posted_at": {
+      "facebook": "2026-12-30T01:37:50.994193+00:00",
+      "instagram": "2026-12-30T01:39:10.989107+00:00"
+    },
     "facebook_story": true,
-    "instagram_story": true
+    "instagram_story": true,
+    "last_result": {
+      "facebook": true,
+      "instagram": true
+    }
   },
   {
     "id": "episode-12-36-lifting-the-solar-arch-off-my",
@@ -8209,9 +8223,16 @@
     },
     "media_url": "https://github.com/SailingJulyTech/sailingjuly-social-poster/releases/download/71e30f79-9976-4baf-b956-2513a67d263d/2f8dd1be-e3ba-4529-bf28-4cb9b93843f2.mp4",
     "media_type": "video",
-    "status": "pending",
-    "posted_at": {},
+    "status": "posted",
+    "posted_at": {
+      "facebook": "2026-12-30T01:39:55.884626+00:00",
+      "instagram": "2026-12-30T01:41:05.429242+00:00"
+    },
     "facebook_story": true,
-    "instagram_story": true
+    "instagram_story": true,
+    "last_result": {
+      "facebook": true,
+      "instagram": true
+    }
   }
 ]
