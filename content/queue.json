@@ -8274,5 +8274,25 @@
     "posted_at": {},
     "facebook_story": true,
     "instagram_story": true
+  },
+  {
+    "id": "ep18-the-bend-12-4-000-arch-or-90-of",
+    "scheduled_for": "2026-12-31T22:30:00Z",
+    "platforms": [
+      "facebook",
+      "instagram",
+      "tiktok"
+    ],
+    "caption": "Commercial solar arches cost about $4,000. I bought 20 feet of pipe for $90 to build my own. Full episode on SailingJuly.",
+    "captions": {
+      "instagram": "Commercial solar arches cost about $4,000. I bought 20 feet of pipe for $90 to build my own. Full episode on SailingJuly.\n#sailing #sailboat #boatrestoration #welding #solararch",
+      "tiktok": "Commercial solar arches cost about $4,000. I bought 20 feet of pipe for $90 to build my own. #sailing #sailboat #boatrestoration #welding #solararch"
+    },
+    "media_url": "https://github.com/SailingJulyTech/sailingjuly-social-poster/releases/download/35536b34-96a1-4024-ad4d-d95b23fb6bc8/88881ea8-fef2-4970-9d4f-498152035fea.mp4",
+    "media_type": "video",
+    "status": "pending",
+    "posted_at": {},
+    "facebook_story": true,
+    "instagram_story": true
   }
 ]
