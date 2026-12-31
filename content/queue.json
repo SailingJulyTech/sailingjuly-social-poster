@@ -8234,5 +8234,25 @@
       "facebook": true,
       "instagram": true
     }
+  },
+  {
+    "id": "ep17-day1-so-many-steps-11-a-marina-wants-my-boat-gone",
+    "scheduled_for": "2026-12-31T22:00:00Z",
+    "platforms": [
+      "facebook",
+      "instagram",
+      "tiktok"
+    ],
+    "caption": "The marina wants my boat gone, and a scrap of pipe decides if I can weld the arch to get her out. Full episode on SailingJuly.",
+    "captions": {
+      "instagram": "The marina wants my boat gone, and a scrap of pipe decides if I can weld the arch to get her out. Full episode on SailingJuly.\n#sailing #sailboat #boatrestoration #welding #pearson34",
+      "tiktok": "The marina wants my boat gone, and a scrap of pipe decides if I can weld the arch to get her out. #sailing #sailboat #boatrestoration #welding #pearson34"
+    },
+    "media_url": "https://github.com/SailingJulyTech/sailingjuly-social-poster/releases/download/3ecd73f3-062c-4481-9b00-c8284cf91776/8a1617c7-01be-4b91-83c4-cfcc13da8845.mp4",
+    "media_type": "video",
+    "status": "pending",
+    "posted_at": {},
+    "facebook_story": true,
+    "instagram_story": true
   }
 ]
