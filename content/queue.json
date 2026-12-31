@@ -8254,5 +8254,25 @@
     "posted_at": {},
     "facebook_story": true,
     "instagram_story": true
+  },
+  {
+    "id": "ep17-day2-it-was-the-gas-4-my-welds-failed-the-gas-was",
+    "scheduled_for": "2026-12-31T23:00:00Z",
+    "platforms": [
+      "facebook",
+      "instagram",
+      "tiktok"
+    ],
+    "caption": "My aluminum welds kept failing and I never checked the gas. Here's what the gas actually does. Full episode on SailingJuly.",
+    "captions": {
+      "instagram": "My aluminum welds kept failing and I never checked the gas. Here's what the gas actually does. Full episode on SailingJuly.\n#welding #tigwelding #aluminum #sailboat #boatrestoration",
+      "tiktok": "My aluminum welds kept failing and I never checked the gas. Here's what the gas actually does. #welding #tigwelding #aluminum #sailboat #boatrestoration"
+    },
+    "media_url": "https://github.com/SailingJulyTech/sailingjuly-social-poster/releases/download/22819f28-58e4-4e97-a4ed-841a417d59b7/5f233bd7-3bc5-42eb-af51-a528fd0c4b1d.mp4",
+    "media_type": "video",
+    "status": "pending",
+    "posted_at": {},
+    "facebook_story": true,
+    "instagram_story": true
   }
 ]
