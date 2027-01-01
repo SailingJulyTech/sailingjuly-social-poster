@@ -8335,5 +8335,25 @@
     "posted_at": {},
     "facebook_story": true,
     "instagram_story": true
+  },
+  {
+    "id": "ep17-day1-so-many-steps-12-showing-my-brother-one-month-of",
+    "scheduled_for": "2027-01-01T22:30:00Z",
+    "platforms": [
+      "facebook",
+      "instagram",
+      "tiktok"
+    ],
+    "caption": "One month of learning to weld, August to September, and I had to show my little brother. Rebuilding a Pearson 34 named July to sail and dive on a budget. Full episode on SailingJuly.",
+    "captions": {
+      "instagram": "One month of learning to weld, August to September, and I had to show my little brother.\nRebuilding a Pearson 34 named July to sail and dive on a budget. Full episode on SailingJuly.\n#welding #learningtoweld #sailboat #boatrebuild #brothers",
+      "tiktok": "One month of learning to weld, August to September, and I had to show my little brother. #welding #learningtoweld #sailboat #boatrebuild #brothers"
+    },
+    "media_url": "https://github.com/SailingJulyTech/sailingjuly-social-poster/releases/download/ed51378c-d73c-4673-acff-d6afa71f863e/bbd9a419-2f85-4ed8-b0e3-54890420f4a0.mp4",
+    "media_type": "video",
+    "status": "pending",
+    "posted_at": {},
+    "facebook_story": true,
+    "instagram_story": true
   }
 ]
