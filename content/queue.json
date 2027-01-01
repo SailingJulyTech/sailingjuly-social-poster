@@ -8250,10 +8250,17 @@
     },
     "media_url": "https://github.com/SailingJulyTech/sailingjuly-social-poster/releases/download/3ecd73f3-062c-4481-9b00-c8284cf91776/8a1617c7-01be-4b91-83c4-cfcc13da8845.mp4",
     "media_type": "video",
-    "status": "pending",
-    "posted_at": {},
+    "status": "posted",
+    "posted_at": {
+      "facebook": "2027-01-01T01:39:14.462460+00:00",
+      "instagram": "2027-01-01T01:40:28.542941+00:00"
+    },
     "facebook_story": true,
-    "instagram_story": true
+    "instagram_story": true,
+    "last_result": {
+      "facebook": true,
+      "instagram": true
+    }
   },
   {
     "id": "ep17-day2-it-was-the-gas-4-my-welds-failed-the-gas-was",
@@ -8270,10 +8277,17 @@
     },
     "media_url": "https://github.com/SailingJulyTech/sailingjuly-social-poster/releases/download/22819f28-58e4-4e97-a4ed-841a417d59b7/5f233bd7-3bc5-42eb-af51-a528fd0c4b1d.mp4",
     "media_type": "video",
-    "status": "pending",
-    "posted_at": {},
+    "status": "posted",
+    "posted_at": {
+      "facebook": "2027-01-01T01:44:02.843342+00:00",
+      "instagram": "2027-01-01T01:46:33.136039+00:00"
+    },
     "facebook_story": true,
-    "instagram_story": true
+    "instagram_story": true,
+    "last_result": {
+      "facebook": true,
+      "instagram": true
+    }
   },
   {
     "id": "ep18-the-bend-12-4-000-arch-or-90-of",
@@ -8290,9 +8304,16 @@
     },
     "media_url": "https://github.com/SailingJulyTech/sailingjuly-social-poster/releases/download/35536b34-96a1-4024-ad4d-d95b23fb6bc8/88881ea8-fef2-4970-9d4f-498152035fea.mp4",
     "media_type": "video",
-    "status": "pending",
-    "posted_at": {},
+    "status": "posted",
+    "posted_at": {
+      "facebook": "2027-01-01T01:41:22.754734+00:00",
+      "instagram": "2027-01-01T01:43:12.617118+00:00"
+    },
     "facebook_story": true,
-    "instagram_story": true
+    "instagram_story": true,
+    "last_result": {
+      "facebook": true,
+      "instagram": true
+    }
   }
 ]
