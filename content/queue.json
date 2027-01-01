@@ -8315,5 +8315,25 @@
       "facebook": true,
       "instagram": true
     }
+  },
+  {
+    "id": "episode-15-61-i-filled-this-plate-s-hole",
+    "scheduled_for": "2027-01-01T22:00:00Z",
+    "platforms": [
+      "facebook",
+      "instagram",
+      "tiktok"
+    ],
+    "caption": "I showed you the hole in this plate before I welded it. Here's the after: it's almost like it was never there. Rebuilding a Pearson 34 named July to sail and dive on a budget. Full episode on SailingJuly.",
+    "captions": {
+      "instagram": "I showed you the hole in this plate before I welded it. Here's the after: it's almost like it was never there.\nRebuilding a Pearson 34 named July to sail and dive on a budget. Full episode on SailingJuly.\n#welding #tigwelding #sailboat #boatrebuild #learningtoweld",
+      "tiktok": "I showed you the hole in this plate before I welded it. Here's the after: it's almost like it was never there. #welding #tigwelding #sailboat #boatrebuild #learningtoweld"
+    },
+    "media_url": "https://github.com/SailingJulyTech/sailingjuly-social-poster/releases/download/d6fdceb4-b2c9-4947-9349-2abdaf7adc53/f81daa6e-ea5b-471b-bfdd-c0b682463887.mp4",
+    "media_type": "video",
+    "status": "pending",
+    "posted_at": {},
+    "facebook_story": true,
+    "instagram_story": true
   }
 ]
