@@ -8369,5 +8369,25 @@
       "facebook": true,
       "instagram": true
     }
+  },
+  {
+    "id": "episode-12-37-one-screw-per-post-holds-my",
+    "scheduled_for": "2027-01-02T22:00:00Z",
+    "platforms": [
+      "facebook",
+      "instagram",
+      "tiktok"
+    ],
+    "caption": "I have to leave the marina, but my solar arch isn't fully welded. It's held to the boat by one screw per post. Rebuilding a Pearson 34 named July to sail and dive on a budget. Full episode on SailingJuly.",
+    "captions": {
+      "instagram": "I have to leave the marina, but my solar arch isn't fully welded. It's held to the boat by one screw per post.\nRebuilding a Pearson 34 named July to sail and dive on a budget. Full episode on SailingJuly.\n#sailboat #boatrebuild #solararch #liveaboard #sailinglife",
+      "tiktok": "I have to leave the marina, but my solar arch isn't fully welded. It's held to the boat by one screw per post. #sailboat #boatrebuild #solararch #liveaboard #sailinglife"
+    },
+    "media_url": "https://github.com/SailingJulyTech/sailingjuly-social-poster/releases/download/cd4dc2c4-d0aa-49f9-9d22-246efb2a6f0c/bb51f3d4-6c83-43b6-b17b-894ef2b37d85.mp4",
+    "media_type": "video",
+    "status": "pending",
+    "posted_at": {},
+    "facebook_story": true,
+    "instagram_story": true
   }
 ]
