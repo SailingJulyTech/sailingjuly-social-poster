@@ -8331,10 +8331,17 @@
     },
     "media_url": "https://github.com/SailingJulyTech/sailingjuly-social-poster/releases/download/d6fdceb4-b2c9-4947-9349-2abdaf7adc53/f81daa6e-ea5b-471b-bfdd-c0b682463887.mp4",
     "media_type": "video",
-    "status": "pending",
-    "posted_at": {},
+    "status": "posted",
+    "posted_at": {
+      "facebook": "2027-01-02T00:07:19.930338+00:00",
+      "instagram": "2027-01-02T00:08:31.881656+00:00"
+    },
     "facebook_story": true,
-    "instagram_story": true
+    "instagram_story": true,
+    "last_result": {
+      "facebook": true,
+      "instagram": true
+    }
   },
   {
     "id": "ep17-day1-so-many-steps-12-showing-my-brother-one-month-of",
@@ -8351,9 +8358,16 @@
     },
     "media_url": "https://github.com/SailingJulyTech/sailingjuly-social-poster/releases/download/ed51378c-d73c-4673-acff-d6afa71f863e/bbd9a419-2f85-4ed8-b0e3-54890420f4a0.mp4",
     "media_type": "video",
-    "status": "pending",
-    "posted_at": {},
+    "status": "posted",
+    "posted_at": {
+      "facebook": "2027-01-02T00:09:09.285600+00:00",
+      "instagram": "2027-01-02T00:10:34.889928+00:00"
+    },
     "facebook_story": true,
-    "instagram_story": true
+    "instagram_story": true,
+    "last_result": {
+      "facebook": true,
+      "instagram": true
+    }
   }
 ]
